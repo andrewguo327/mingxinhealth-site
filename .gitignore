@@ -1,0 +1,24 @@
+# ------------------------------------------------------------------
+# Local working artefacts — screenshots, previews and scratch dumps.
+# Real site assets live in /img and are NOT affected by these rules.
+# ------------------------------------------------------------------
+/preview*.png
+/preview*.jpg
+/bright*.png
+/chk*.png
+/seg*.png
+/lang-*.png
+/live-*.png
+/live-*.jpg
+/hero-live.jpg
+/_*.json
+/index.legacy.html
+
+# ------------------------------------------------------------------
+# OS / editor noise
+# ------------------------------------------------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+*.tmp
