@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Mingxin Medical Tourism in China — Medical Care, Arranged End to End</title>
-<meta name="description" content="Mingxin Medical Tourism arranges medical care in China for international patients and referring clinics: airport pickup, hospital appointments, treatment, recovery and follow-up, handled by one English-speaking coordinator.">
+<title>Mingxin Medical Tourism (China) — Medical Packages, Priced Up Front</title>
+<meta name="description" content="Choose a medical package in China with a fixed service fee: health checkup, second opinion, cancer and CAR-T coordination, surgery, TCM and rehabilitation. One English-speaking coordinator from airport to follow-up.">
 <link rel="canonical" href="https://mingxinhealth.com/">
 <link rel="alternate" hreflang="en" href="https://mingxinhealth.com/">
 <link rel="alternate" hreflang="ru" href="https://mingxinhealth.com/?lang=ru">
@@ -13,14 +13,12 @@
 <meta name="robots" content="index, follow">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Mingxin Medical Tourism (China)">
-<meta property="og:title" content="Mingxin Medical Tourism in China — Medical Care, Arranged End to End">
-<meta property="og:description" content="Medical care in China arranged end to end for international patients and referring clinics — arrival pickup, hospital appointments, treatment, recovery and follow-up.">
+<meta property="og:title" content="Mingxin Medical Tourism in China — Medical Packages, Priced Up Front">
+<meta property="og:description" content="Fixed-fee medical packages in China, itemised hospital estimates, and one coordinator from airport pickup to follow-up.">
 <meta property="og:url" content="https://mingxinhealth.com/">
 <meta property="og:image" content="https://mingxinhealth.com/img/hero-1600.jpg">
 <meta property="og:locale" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Mingxin Medical Tourism in China">
-<meta name="twitter:description" content="Medical care in China arranged end to end by one English-speaking coordinator.">
 <meta name="twitter:image" content="https://mingxinhealth.com/img/hero-1600.jpg">
 <link rel="icon" href="img/favicon-32.png" sizes="32x32">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
@@ -31,7 +29,7 @@
   "@type": "MedicalBusiness",
   "name": "Mingxin Medical Tourism (China)",
   "url": "https://mingxinhealth.com/",
-  "description": "Medical tourism arrangement services in China for international patients and referring clinics.",
+  "description": "Medical tourism arrangement services and fixed-fee care packages in China for international patients and referring clinics.",
   "telephone": "+86 175 6169 3933",
   "email": "andrew@mingxinhealth.com",
   "areaServed": "Worldwide",
@@ -40,302 +38,370 @@
 </script>
 <style>
   :root{
-    --navy:#123B5C;
-    --navy-deep:#0B2740;
-    --gold:#C8A45C;
-    --gold-soft:#E4CD9F;
-    --blue:#2A3FAB;
-    --paper:#F5F2EC;
-    --white:#ffffff;
-    --ink:#1A222C;
-    --muted:#5C6A78;
-    --line:#DDD7C9;
-    --wrap:1160px;
+    --navy:#123B5C; --navy-deep:#0B2740; --gold:#C8A45C; --gold-soft:#E4CD9F;
+    --blue:#2A3FAB; --paper:#F5F2EC; --white:#fff; --ink:#1A222C; --muted:#5C6A78;
+    --line:#DDD7C9; --wrap:1180px;
   }
   *{box-sizing:border-box;margin:0;padding:0}
   html{scroll-behavior:smooth}
-  body{
-    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,"Helvetica Neue",Arial,sans-serif;
-    color:var(--ink); background:var(--paper); line-height:1.66;
-    -webkit-font-smoothing:antialiased; overflow-x:hidden;
-  }
+  body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,"Helvetica Neue",Arial,sans-serif;
+    color:var(--ink);background:var(--paper);line-height:1.66;-webkit-font-smoothing:antialiased;overflow-x:hidden}
   img{display:block;max-width:100%}
   a{color:inherit;text-decoration:none}
+  button{font:inherit;color:inherit}
   .wrap{max-width:var(--wrap);margin:0 auto;padding:0 32px}
   h1,h2,h3,h4{font-weight:600;letter-spacing:-.018em;line-height:1.16}
   section{position:relative}
+  body.lock{overflow:hidden}
 
-  /* ---------- header ---------- */
-  header{
-    position:fixed;inset:0 0 auto 0;z-index:100;
-    background:var(--navy);
-    transition:box-shadow .3s, background .3s;
-  }
-  header.scrolled{box-shadow:0 1px 18px rgba(10,30,50,.22)}
-  .nav-inner{max-width:var(--wrap);margin:0 auto;padding:0 32px;
-    height:78px;display:flex;align-items:center;justify-content:space-between;gap:24px}
-  .logo{display:flex;align-items:center;gap:13px;flex:none}
+  /* header */
+  header{position:fixed;inset:0 0 auto 0;z-index:100;background:var(--navy);transition:box-shadow .3s,background .3s}
+  header.scrolled{box-shadow:0 1px 18px rgba(10,30,50,.24)}
+  .nav-inner{max-width:var(--wrap);margin:0 auto;padding:0 32px;height:78px;display:flex;align-items:center;justify-content:space-between;gap:22px}
+  .logo{display:flex;align-items:center;gap:12px;flex:none}
   .logo img{height:40px;width:auto}
   .logo .txt{display:flex;flex-direction:column;gap:3px;line-height:1}
   .logo .txt b{font-size:13.5px;font-weight:600;letter-spacing:.16em;color:#fff}
   .logo .txt span{font-size:8px;letter-spacing:.28em;color:rgba(255,255,255,.6)}
-  @media(max-width:520px){.logo img{height:34px}.logo .txt b{font-size:11px}.logo .txt span{font-size:7px}}
-  .nav{display:flex;align-items:center;gap:30px;font-size:13.5px;letter-spacing:.045em;text-transform:uppercase}
+  .nav{display:flex;align-items:center;gap:26px;font-size:13px;letter-spacing:.045em;text-transform:uppercase}
   .nav a{color:rgba(255,255,255,.78);transition:color .2s}
   .nav a:hover{color:#fff}
-  .nav .btn-mini{
-    color:#16202B;background:var(--gold);padding:11px 20px;border-radius:2px;
-    text-transform:none;letter-spacing:.01em;font-size:13.5px;font-weight:600;transition:background .2s;
-  }
+  .nav .btn-mini{color:#16202B;background:var(--gold);padding:10px 18px;border-radius:2px;text-transform:none;
+    letter-spacing:.01em;font-size:13px;font-weight:600;transition:background .2s}
   .nav .btn-mini:hover{background:#D8B775;color:#16202B}
-  .burger{display:none;width:44px;height:44px;border:1px solid rgba(255,255,255,.28);
-    background:none;border-radius:2px;cursor:pointer;align-items:center;justify-content:center}
+  .hdr-right{display:flex;align-items:center;gap:12px;flex:none}
+  .plan-btn{display:inline-flex;align-items:center;gap:8px;background:none;border:1px solid rgba(255,255,255,.28);
+    border-radius:2px;padding:9px 13px;color:#fff;font-size:12.5px;font-weight:600;letter-spacing:.03em;cursor:pointer;transition:border-color .2s,background .2s}
+  .plan-btn:hover{border-color:var(--gold);background:rgba(200,164,92,.12)}
+  .plan-btn svg{width:16px;height:16px;stroke-width:1.7}
+  .plan-btn .cnt{min-width:18px;height:18px;border-radius:9px;background:var(--gold);color:#16202B;font-size:11px;
+    display:inline-flex;align-items:center;justify-content:center;padding:0 5px;font-weight:700}
+  .plan-btn .cnt[hidden]{display:none}
+  .burger{display:none;width:44px;height:44px;border:1px solid rgba(255,255,255,.28);background:none;
+    border-radius:2px;cursor:pointer;align-items:center;justify-content:center}
   .burger span{display:block;width:18px;height:1.5px;background:#fff;position:relative}
   .burger span:before,.burger span:after{content:"";position:absolute;left:0;width:18px;height:1.5px;background:#fff}
   .burger span:before{top:-5px}.burger span:after{top:5px}
-  .mobile-menu{
-    display:none;background:var(--navy);border-top:1px solid rgba(255,255,255,.1);
-    padding:8px 32px 24px;flex-direction:column;gap:0
-  }
+  .mobile-menu{display:none;background:var(--navy);border-top:1px solid rgba(255,255,255,.1);
+    padding:8px 32px 24px;flex-direction:column}
   .mobile-menu a{color:rgba(255,255,255,.85);padding:14px 0;border-bottom:1px solid rgba(255,255,255,.08);font-size:14px}
   .mobile-menu.open{display:flex}
-  @media(max-width:900px){
-    .nav{display:none}
-    .burger{display:flex}
-  }
+  @media(max-width:1020px){.nav{display:none}.burger{display:flex}}
+  @media(max-width:520px){.logo img{height:34px}.logo .txt b{font-size:11px}.logo .txt span{font-size:7px}}
 
-  /* ---------- hero ---------- */
-  .hero{
-    position:relative;min-height:min(86vh,820px);display:flex;align-items:flex-end;
-    background:url("img/hero-1600.jpg") center 46%/cover no-repeat #2C7BA8;
-    padding:150px 0 72px;overflow:hidden;
-  }
-  .hero:before{
-    content:"";position:absolute;inset:0;
-    background:
-      linear-gradient(90deg,rgba(9,34,56,.34) 0%,rgba(9,34,56,.15) 34%,rgba(9,34,56,0) 58%,rgba(9,34,56,0) 100%),
-      linear-gradient(0deg,rgba(9,34,56,.16) 0%,rgba(9,34,56,0) 30%);
-  }
+  /* hero */
+  .hero{position:relative;min-height:min(84vh,790px);display:flex;align-items:flex-end;
+    background:url("img/hero-1600.jpg") center 46%/cover no-repeat #2C7BA8;padding:150px 0 66px;overflow:hidden}
+  .hero:before{content:"";position:absolute;inset:0;
+    background:linear-gradient(90deg,rgba(9,34,56,.46) 0%,rgba(9,34,56,.24) 38%,rgba(9,34,56,0) 62%,rgba(9,34,56,0) 100%),
+      linear-gradient(0deg,rgba(9,34,56,.2) 0%,rgba(9,34,56,0) 34%)}
   .hero .wrap{position:relative;z-index:2;width:100%}
-  .hero-body{max-width:660px;color:#fff}
-  .eyebrow{display:flex;align-items:center;gap:14px;margin-bottom:26px}
+  .hero-body{max-width:690px;color:#fff}
+  .eyebrow{display:flex;align-items:center;gap:14px;margin-bottom:24px}
   .eyebrow i{display:block;width:44px;height:1px;background:var(--gold);flex:none}
   .eyebrow span{font-size:11.5px;letter-spacing:.34em;text-transform:uppercase;color:#F7E6C2;font-weight:600;
     text-shadow:0 1px 4px rgba(0,15,30,.72),0 0 20px rgba(0,15,30,.45)}
-  .hero h1{
-    font-size:clamp(32px,4.9vw,60px);font-weight:600;line-height:1.1;letter-spacing:-.028em;
-    text-shadow:0 2px 34px rgba(0,18,32,.62),0 1px 6px rgba(0,18,32,.4);
-  }
+  .hero h1{font-size:clamp(32px,4.8vw,58px);line-height:1.1;letter-spacing:-.028em;
+    text-shadow:0 2px 42px rgba(0,18,32,.78),0 1px 8px rgba(0,18,32,.55)}
   .hero h1 em{font-style:normal;color:var(--gold-soft)}
-  .hero .sub{margin-top:26px;font-size:clamp(15.5px,1.55vw,18.5px);color:rgba(255,255,255,.96);max-width:54ch;line-height:1.7;text-shadow:0 1px 18px rgba(0,18,32,.62),0 1px 4px rgba(0,18,32,.35)}
-  .hero-cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:38px}
-  .btn{display:inline-flex;align-items:center;gap:10px;padding:15px 28px;border-radius:2px;
-    font-size:14.5px;font-weight:600;letter-spacing:.01em;transition:transform .18s,background .2s,border-color .2s,color .2s}
+  .hero .sub{margin-top:24px;font-size:clamp(15.5px,1.5vw,18px);color:rgba(255,255,255,.96);max-width:54ch;line-height:1.7;
+    text-shadow:0 1px 18px rgba(0,18,32,.62),0 1px 4px rgba(0,18,32,.35)}
+  .hero-cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px}
+  .btn{display:inline-flex;align-items:center;gap:10px;padding:15px 28px;border-radius:2px;font-size:14.5px;font-weight:600;
+    letter-spacing:.01em;transition:transform .18s,background .2s,border-color .2s,color .2s;cursor:pointer;border:none}
   .btn:hover{transform:translateY(-1px)}
   .btn svg{width:15px;height:15px;flex:none}
   .btn-gold{background:var(--gold);color:#14202C}
   .btn-gold:hover{background:#D8B775}
   .btn-ghost{border:1px solid rgba(255,255,255,.55);color:#fff;background:rgba(9,34,56,.34);backdrop-filter:blur(3px)}
   .btn-ghost:hover{border-color:var(--gold);color:var(--gold-soft)}
-  .hero-note{margin-top:24px;font-size:12.5px;letter-spacing:.02em;color:rgba(255,255,255,.9);text-shadow:0 1px 10px rgba(0,20,35,.4)}
+  .hero-note{margin-top:22px;font-size:12.5px;color:rgba(255,255,255,.92);text-shadow:0 1px 10px rgba(0,20,35,.4)}
+  .hero-facts{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
+  .hero-facts span{font-size:11.5px;letter-spacing:.015em;color:#EAF2F9;background:rgba(9,34,56,.44);
+    border:1px solid rgba(255,255,255,.22);padding:6px 11px;backdrop-filter:blur(4px);border-radius:2px}
 
-  /* ---------- quick links ---------- */
+  /* quick strip */
   .quick{background:var(--white);border-bottom:1px solid var(--line)}
   .quick-grid{display:grid;grid-template-columns:repeat(4,1fr)}
-  .q-item{padding:36px 30px 32px;border-right:1px solid var(--line);transition:background .25s;position:relative}
+  .q-item{padding:32px 28px 30px;border-right:1px solid var(--line);position:relative;transition:background .25s}
   .q-item:last-child{border-right:none}
   .q-item:hover{background:#FBF9F5}
-  .q-item .ic{width:26px;height:26px;margin-bottom:18px;color:var(--gold)}
-  .q-item .ic svg{width:26px;height:26px;stroke-width:1.6}
-  .q-item h4{font-size:15.5px;letter-spacing:-.005em;margin-bottom:8px}
-  .q-item p{font-size:13px;color:var(--muted);line-height:1.6}
-  .q-item .go{position:absolute;top:34px;right:28px;color:#C3BCAC;font-size:16px;transition:transform .25s,color .25s}
+  .q-item .ic{width:24px;height:24px;margin-bottom:16px;color:var(--gold)}
+  .q-item .ic svg{width:24px;height:24px;stroke-width:1.6}
+  .q-item h4{font-size:15px;margin-bottom:7px}
+  .q-item p{font-size:12.8px;color:var(--muted);line-height:1.6}
+  .q-item .go{position:absolute;top:30px;right:26px;color:#C3BCAC;font-size:15px;transition:transform .25s,color .25s}
   .q-item:hover .go{transform:translateX(3px);color:var(--gold)}
-  @media(max-width:900px){
-    .quick-grid{grid-template-columns:1fr 1fr}
-    .q-item{border-bottom:1px solid var(--line)}
-    .q-item:nth-child(2n){border-right:none}
-  }
+  @media(max-width:900px){.quick-grid{grid-template-columns:1fr 1fr}.q-item{border-bottom:1px solid var(--line)}
+    .q-item:nth-child(2n){border-right:none}}
   @media(max-width:560px){.quick-grid{grid-template-columns:1fr}}
 
-  /* ---------- shared section bits ---------- */
-  .sec{padding:104px 0}
-  .sec.tight{padding:88px 0}
-  .kicker{display:flex;align-items:center;gap:12px;margin-bottom:18px}
+  /* shared */
+  .sec{padding:100px 0}
+  .kicker{display:flex;align-items:center;gap:12px;margin-bottom:16px}
   .kicker i{width:30px;height:1px;background:var(--gold);display:block}
   .kicker span{font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:#9A7D42;font-weight:700}
-  h2{font-size:clamp(27px,3.3vw,40px);letter-spacing:-.024em;line-height:1.14}
-  .lead{margin-top:18px;font-size:16.5px;color:var(--muted);max-width:58ch}
+  h2{font-size:clamp(27px,3.2vw,39px);letter-spacing:-.024em;line-height:1.14}
+  .lead{margin-top:16px;font-size:16px;color:var(--muted);max-width:60ch}
 
-  /* ---------- intro ---------- */
-  .intro{background:var(--paper)}
-  .intro .grid{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center}
-  .intro figure{position:relative}
-  .intro figure img{width:100%;aspect-ratio:4/3;object-fit:cover}
-  .intro figure .cap{
-    position:absolute;left:0;bottom:0;background:var(--navy);color:#EAF0F6;
-    font-size:11px;letter-spacing:.16em;text-transform:uppercase;padding:10px 16px
-  }
-  .intro h2{max-width:20ch}
-  .intro .lead{max-width:46ch}
+  /* packages */
+  .packages{background:var(--white)}
+  .pkg-head{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;flex-wrap:wrap}
+  .pkg-head .lead{max-width:56ch}
+  .filters{display:flex;flex-wrap:wrap;gap:6px;margin:40px 0 30px;border-bottom:1px solid var(--line);padding-bottom:0}
+  .filters button{background:none;border:none;border-bottom:2px solid transparent;padding:11px 16px;font-size:13.5px;
+    color:var(--muted);cursor:pointer;letter-spacing:.01em;transition:color .2s,border-color .2s;margin-bottom:-1px}
+  .filters button:hover{color:var(--navy)}
+  .filters button.on{color:var(--navy);border-color:var(--gold);font-weight:600}
+  .pkg-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+  .pkg{border:1px solid var(--line);background:#fff;display:flex;flex-direction:column;
+    transition:border-color .25s,box-shadow .25s,transform .25s}
+  .pkg:hover{border-color:#C9BC9C;box-shadow:0 18px 40px -28px rgba(11,39,64,.5);transform:translateY(-2px)}
+  .pkg.hide{display:none}
+  .pkg-media{position:relative;aspect-ratio:16/10;overflow:hidden;background:#DCE5EC}
+  .pkg-media img{width:100%;height:100%;object-fit:cover;object-position:center 30%;transition:transform .5s}
+  .pkg:hover .pkg-media img{transform:scale(1.03)}
+  .pkg-media .tag{position:absolute;left:0;top:0;background:var(--navy);color:#E8EFF6;font-size:10px;
+    letter-spacing:.16em;text-transform:uppercase;padding:7px 12px}
+  .pkg-body{padding:24px 24px 22px;display:flex;flex-direction:column;flex:1}
+  .pkg-body h3{font-size:19px;letter-spacing:-.015em;margin-bottom:6px}
+  .pkg-sub{font-size:12px;color:#8A7450;letter-spacing:.03em;margin-bottom:16px}
+  .pkg-incl{list-style:none;margin-bottom:20px}
+  .pkg-incl li{font-size:13px;color:var(--muted);padding-left:16px;position:relative;line-height:1.55;margin-bottom:7px}
+  .pkg-incl li:before{content:"";position:absolute;left:0;top:8px;width:5px;height:5px;border:1px solid var(--gold);border-radius:50%}
+  .pkg-foot{margin-top:auto;padding-top:16px;border-top:1px solid var(--line);display:flex;flex-direction:column;
+    gap:14px;align-items:stretch}
+  .price .cur{display:block;font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:#9A7D42}
+  .price b{font-size:23px;font-weight:600;letter-spacing:-.02em;color:var(--navy);line-height:1.2;display:block}
+  .price .unit{font-size:11px;color:#8B96A1}
+  .pkg-act{display:grid;grid-template-columns:auto 1fr;gap:8px;align-items:center}
+  .btn-line{background:none;border:1px solid var(--line);border-radius:2px;padding:10px 13px;font-size:12.5px;
+    color:var(--navy);cursor:pointer;transition:border-color .2s,color .2s}
+  .btn-line:hover{border-color:var(--gold);color:#8E6F31}
+  .btn-add{background:var(--navy);color:#fff;border:1px solid var(--navy);border-radius:2px;padding:10px 15px;
+    font-size:12.5px;font-weight:600;cursor:pointer;transition:background .2s,border-color .2s;text-align:center}
+  .btn-add:hover{background:#1A4E77;border-color:#1A4E77}
+  .btn-add.added{background:#2E7D5B;border-color:#2E7D5B}
+  .pkg-note{margin-top:34px;font-size:12.5px;color:#7C8895;max-width:92ch;padding-left:16px;border-left:2px solid var(--gold)}
+  @media(max-width:1000px){.pkg-grid{grid-template-columns:1fr 1fr}}
+  @media(max-width:640px){.pkg-grid{grid-template-columns:1fr}}
 
-  /* ---------- services ---------- */
-  .services{background:var(--white)}
-  .svc{display:grid;grid-template-columns:1fr 1fr;gap:78px;align-items:center;
-    padding:54px 0;border-top:1px solid var(--line)}
-  .svc:first-of-type{border-top:none;padding-top:0}
-  .svc.rev .svc-media{order:2}
-  .svc.rev .svc-copy{order:1}
-  .svc-media img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:center 18%}
-  .svc-copy .no{font-size:11px;letter-spacing:.2em;color:#A98B4D;font-weight:700;margin-bottom:14px}
-  .svc-copy h3{font-size:clamp(21px,2.2vw,27px);letter-spacing:-.02em;margin-bottom:12px}
-  .svc-copy p{font-size:15px;color:var(--muted);max-width:44ch}
-  .svc-copy .more{display:inline-flex;align-items:center;gap:9px;margin-top:22px;
-    font-size:13px;letter-spacing:.13em;text-transform:uppercase;font-weight:600;color:var(--navy);
-    border-bottom:1px solid rgba(18,59,92,.28);padding-bottom:5px;transition:border-color .2s,color .2s}
-  .svc-copy .more:hover{border-color:var(--gold);color:#8E6F31}
-  @media(max-width:900px){
-    .svc{grid-template-columns:1fr;gap:28px;padding:44px 0}
-    .svc.rev .svc-media{order:1}
-    .svc.rev .svc-copy{order:2}
-  }
+  /* estimate */
+  .estimate{background:var(--paper)}
+  .est-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:64px;align-items:start}
+  .est-table{width:100%;border-collapse:collapse;font-size:13.5px;background:#fff;border:1px solid var(--line)}
+  .est-table th,.est-table td{padding:13px 16px;text-align:left;border-bottom:1px solid var(--line)}
+  .est-table th{background:var(--navy);color:#E8EFF6;font-size:11px;letter-spacing:.12em;text-transform:uppercase;font-weight:600}
+  .est-table td:nth-child(2),.est-table td:nth-child(3){white-space:nowrap;color:var(--navy);font-weight:600}
+  .est-table tr:last-child td{border-bottom:none}
+  .est-table tr:nth-child(even) td{background:#FBFAF7}
+  .pay-steps{list-style:none;margin-top:30px}
+  .pay-steps li{display:flex;gap:14px;padding:15px 0;border-bottom:1px solid var(--line);font-size:14px}
+  .pay-steps li:last-child{border-bottom:none}
+  .pay-steps .n{width:24px;height:24px;flex:none;border:1px solid var(--gold);border-radius:50%;color:#8E6F31;
+    font-size:11.5px;font-weight:700;display:flex;align-items:center;justify-content:center;margin-top:2px}
+  @media(max-width:900px){.est-grid{grid-template-columns:1fr;gap:40px}}
 
-  /* ---------- process ---------- */
-  .process{background:var(--paper)}
-  .process-head{max-width:58ch;margin-bottom:52px}
-  .steps{display:grid;grid-template-columns:repeat(5,1fr);border-top:1px solid var(--line)}
-  .step{padding:30px 22px 8px;border-right:1px solid var(--line);position:relative}
+  /* process */
+  .process{background:var(--white)}
+  .steps{display:grid;grid-template-columns:repeat(5,1fr);border-top:1px solid var(--line);margin-top:46px}
+  .step{padding:28px 22px 6px;border-right:1px solid var(--line)}
   .step:last-child{border-right:none}
-  .step .no{font-size:11px;letter-spacing:.16em;color:#A98B4D;font-weight:700;margin-bottom:16px}
-  .step h4{font-size:15.5px;margin-bottom:10px;letter-spacing:-.01em}
-  .step p{font-size:13.2px;color:var(--muted);line-height:1.62}
-  @media(max-width:900px){
-    .steps{grid-template-columns:1fr 1fr}
-    .step{border-bottom:1px solid var(--line);padding:26px 0 22px}
-    .step:nth-child(2n){border-right:none}
-  }
+  .step .no{font-size:11px;letter-spacing:.16em;color:#A98B4D;font-weight:700;margin-bottom:14px}
+  .step h4{font-size:15px;margin-bottom:9px}
+  .step p{font-size:13px;color:var(--muted);line-height:1.6}
+  @media(max-width:900px){.steps{grid-template-columns:1fr 1fr}.step{border-bottom:1px solid var(--line);padding:24px 0}
+    .step:nth-child(2n){border-right:none}}
   @media(max-width:560px){.steps{grid-template-columns:1fr}.step{border-right:none}}
 
-  /* ---------- arrange ---------- */
-  .arrange{background:var(--white)}
-  .arrange .grid{display:grid;grid-template-columns:1.05fr .95fr;gap:70px;align-items:start}
-  .list{list-style:none;margin-top:30px}
-  .list li{display:flex;gap:14px;padding:15px 0;border-bottom:1px solid var(--line);font-size:15px}
+  /* scope */
+  .scope{background:var(--paper)}
+  .scope-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);margin-top:44px}
+  .sc{background:#fff;padding:30px 28px}
+  .sc h4{font-size:15.5px;margin-bottom:8px}
+  .sc p{font-size:13px;color:var(--muted);line-height:1.62}
+  .sc .n{font-size:10.5px;letter-spacing:.2em;color:#A98B4D;font-weight:700;margin-bottom:12px}
+  @media(max-width:900px){.scope-grid{grid-template-columns:1fr 1fr}}
+  @media(max-width:560px){.scope-grid{grid-template-columns:1fr}}
+
+  /* partners */
+  .partners{background:var(--navy);color:#DCE7F0}
+  .partners .grid{display:grid;grid-template-columns:1.05fr .95fr;gap:64px;align-items:start}
+  .partners .kicker span{color:var(--gold-soft)}
+  .partners h2{color:#fff}
+  .partners .lead{color:#A9BECD}
+  .list{list-style:none;margin-top:26px}
+  .list li{display:flex;gap:14px;padding:14px 0;border-bottom:1px solid rgba(255,255,255,.13);font-size:14.5px;color:#CBD9E5}
   .list li:last-child{border-bottom:none}
-  .tick{width:17px;height:17px;flex:none;margin-top:4px;border:1px solid var(--gold);border-radius:50%;position:relative}
+  .tick{width:17px;height:17px;flex:none;margin-top:4px;border:1px solid rgba(255,255,255,.42);border-radius:50%;position:relative}
   .tick:after{content:"";position:absolute;left:4.5px;top:3.5px;width:6px;height:3.5px;
-    border-left:1.5px solid var(--gold);border-bottom:1.5px solid var(--gold);transform:rotate(-45deg)}
-  .side-card{background:var(--navy);color:#E8EFF6;padding:44px 40px}
-  .side-card h3{color:#fff;font-size:19px;margin-bottom:18px}
-  .side-card p{font-size:14px;color:#B7C7D6;margin-bottom:16px}
-  .side-card .rule{height:1px;background:rgba(255,255,255,.14);margin:26px 0}
-  .side-card .last{margin-bottom:0}
-  @media(max-width:900px){.arrange .grid{grid-template-columns:1fr;gap:40px}}
-
-  /* ---------- clinics ---------- */
-  .clinics{background:var(--navy);color:#DCE7F0}
-  .clinics .grid{display:grid;grid-template-columns:1.05fr .95fr;gap:70px;align-items:start}
-  .clinics .kicker span{color:var(--gold-soft)}
-  .clinics h2{color:#fff}
-  .clinics .lead{color:#A9BECD;max-width:48ch}
-  .clinics .list li{border-bottom:1px solid rgba(255,255,255,.13);color:#CBD9E5}
-  .clinics .tick{border-color:rgba(255,255,255,.42)}
-  .clinics .tick:after{border-color:var(--gold-soft)}
-  .refer-box{border:1px solid rgba(255,255,255,.2);padding:38px 34px}
-  .refer-box h3{color:#fff;font-size:18px;margin-bottom:14px}
+    border-left:1.5px solid var(--gold-soft);border-bottom:1.5px solid var(--gold-soft);transform:rotate(-45deg)}
+  .refer-box{border:1px solid rgba(255,255,255,.2);padding:36px 32px}
+  .refer-box h3{color:#fff;font-size:18px;margin-bottom:12px}
   .refer-box p{font-size:14px;color:#A9BECD}
-  .refer-box .mail{display:inline-block;margin-top:22px;color:var(--gold-soft);font-size:15px;
+  .refer-box .mail{display:inline-block;margin-top:20px;color:var(--gold-soft);font-size:15px;
     border-bottom:1px solid rgba(228,205,159,.45);padding-bottom:3px}
-  @media(max-width:900px){.clinics .grid{grid-template-columns:1fr;gap:40px}}
+  @media(max-width:900px){.partners .grid{grid-template-columns:1fr;gap:40px}}
 
-  /* ---------- contact ---------- */
+  /* faq */
+  .faq{background:var(--white)}
+  .faq-list{max-width:860px;margin-top:36px;border-top:1px solid var(--line)}
+  details{border-bottom:1px solid var(--line)}
+  summary{cursor:pointer;list-style:none;padding:20px 34px 20px 0;position:relative;font-size:15.5px;font-weight:600;
+    letter-spacing:-.005em;color:var(--navy)}
+  summary::-webkit-details-marker{display:none}
+  summary:after{content:"";position:absolute;right:6px;top:27px;width:9px;height:9px;border-right:1.5px solid #A98B4D;
+    border-bottom:1.5px solid #A98B4D;transform:rotate(45deg);transition:transform .25s}
+  details[open] summary:after{transform:rotate(-135deg)}
+  details p{padding:0 34px 22px 0;font-size:14px;color:var(--muted);max-width:76ch;line-height:1.72}
+
+  /* contact */
   .contact{background:var(--paper)}
-  .contact-card{background:var(--white);border:1px solid var(--line);display:grid;grid-template-columns:1.1fr .9fr}
-  .contact-left{padding:60px 54px}
-  .contact-left h2{font-size:clamp(25px,3vw,34px)}
-  .contact-left p{margin-top:16px;color:var(--muted);font-size:15px;max-width:44ch}
-  .who{margin-top:36px;padding-top:28px;border-top:1px solid var(--line)}
-  .who .nm{font-size:16.5px;font-weight:600}
+  .contact-card{background:#fff;border:1px solid var(--line);display:grid;grid-template-columns:1.1fr .9fr}
+  .contact-left{padding:54px 50px}
+  .contact-left h2{font-size:clamp(24px,2.9vw,33px)}
+  .contact-left p{margin-top:14px;color:var(--muted);font-size:15px;max-width:44ch}
+  .who{margin-top:32px;padding-top:24px;border-top:1px solid var(--line)}
+  .who .nm{font-size:16px;font-weight:600}
   .who .rl{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-top:5px}
-  .contact-right{background:var(--navy-deep);color:#DCE7F0;padding:60px 48px;display:flex;flex-direction:column;justify-content:center}
-  .chan{display:block;margin-bottom:22px}
-  .chan span{display:block;font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold-soft);margin-bottom:6px}
-  .chan a{font-size:16.5px;color:#fff;border-bottom:1px solid rgba(255,255,255,.25);padding-bottom:2px}
+  .contact-right{background:var(--navy-deep);color:#DCE7F0;padding:54px 44px;display:flex;flex-direction:column;justify-content:center}
+  .chan{display:block;margin-bottom:20px}
+  .chan span{display:block;font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold-soft);margin-bottom:5px}
+  .chan a{font-size:16px;color:#fff;border-bottom:1px solid rgba(255,255,255,.25);padding-bottom:2px}
   .chan a:hover{color:var(--gold-soft);border-color:var(--gold-soft)}
-  .resp{font-size:12px;color:#8FA5B8;margin-top:8px;max-width:36ch}
-  @media(max-width:860px){
-    .contact-card{grid-template-columns:1fr}
-    .contact-left,.contact-right{padding:38px 28px}
-  }
+  .resp{font-size:12px;color:#8FA5B8;margin-top:6px;max-width:36ch}
+  @media(max-width:860px){.contact-card{grid-template-columns:1fr}.contact-left,.contact-right{padding:34px 26px}}
 
-  /* ---------- footer ---------- */
-  footer{background:var(--navy-deep);color:#8BA0B4;padding:56px 0 44px;font-size:13px}
-  footer .top{display:flex;flex-wrap:wrap;gap:36px;justify-content:space-between;align-items:flex-start;
-    padding-bottom:34px;border-bottom:1px solid rgba(255,255,255,.1)}
-  footer .logo-f img{height:46px;width:auto;opacity:.95}
+  /* footer */
+  footer{background:var(--navy-deep);color:#8BA0B4;padding:50px 0 40px;font-size:13px}
+  footer .top{display:flex;flex-wrap:wrap;gap:32px;justify-content:space-between;align-items:flex-start;
+    padding-bottom:30px;border-bottom:1px solid rgba(255,255,255,.1)}
+  footer .logo-f img{height:44px;width:auto;opacity:.95}
   .logo-txt{display:flex;flex-direction:column;gap:4px;line-height:1}
   .logo-txt b{font-size:14px;font-weight:600;letter-spacing:.16em;color:#fff}
   .logo-txt span{font-size:8px;letter-spacing:.28em;color:rgba(255,255,255,.55)}
   footer p{max-width:68ch;line-height:1.72}
-  footer .fine{margin-top:16px;font-size:11.5px;color:#6F8497;line-height:1.7}
+  footer .fine{margin-top:14px;font-size:11.5px;color:#6F8497;line-height:1.7}
   footer .right{text-align:right;min-width:200px;font-size:12px}
   @media(max-width:640px){footer .right{text-align:left}}
 
-  /* ---------- language switch ---------- */
+  /* language */
   .lang{position:relative;flex:none}
-  .lang-btn{display:inline-flex;align-items:center;gap:7px;font:inherit;font-size:12px;font-weight:600;
-    letter-spacing:.08em;color:rgba(255,255,255,.86);background:none;border:1px solid rgba(255,255,255,.26);
-    border-radius:2px;padding:9px 11px;cursor:pointer;transition:border-color .2s,color .2s}
+  .lang-btn{display:inline-flex;align-items:center;gap:7px;font-size:12px;font-weight:600;letter-spacing:.08em;
+    color:rgba(255,255,255,.86);background:none;border:1px solid rgba(255,255,255,.26);border-radius:2px;
+    padding:9px 11px;cursor:pointer;transition:border-color .2s,color .2s}
   .lang-btn:hover{color:#fff;border-color:rgba(255,255,255,.5)}
   .lang-btn .car{width:0;height:0;border-left:4px solid transparent;border-right:4px solid transparent;
     border-top:5px solid currentColor;opacity:.75;margin-top:1px}
-  .lang-menu{position:absolute;top:calc(100% + 8px);right:0;min-width:158px;background:#fff;border:1px solid var(--line);
+  .lang-menu{position:absolute;top:calc(100% + 8px);right:0;min-width:150px;background:#fff;border:1px solid var(--line);
     border-radius:2px;box-shadow:0 12px 32px rgba(10,30,50,.18);padding:6px;z-index:140;list-style:none}
   .lang-menu[hidden]{display:none}
-  .lang-menu button{display:block;width:100%;text-align:left;font:inherit;font-size:13.5px;color:#243447;
-    background:none;border:none;padding:9px 12px;cursor:pointer;border-radius:2px}
+  .lang-menu button{display:block;width:100%;text-align:left;font-size:13.5px;color:#243447;background:none;border:none;
+    padding:9px 12px;cursor:pointer;border-radius:2px}
   .lang-menu button:hover{background:#F4F1EA}
   .lang-menu button[aria-current="true"]{color:#8E6F31;font-weight:600}
-  .lang-m{display:flex;gap:8px;padding:18px 0 2px;flex-wrap:wrap}
-  .lang-m button{font:inherit;font-size:12.5px;color:rgba(255,255,255,.8);background:none;
-    border:1px solid rgba(255,255,255,.24);border-radius:2px;padding:8px 12px;cursor:pointer}
+  .lang-m{display:flex;gap:8px;padding:16px 0 2px;flex-wrap:wrap}
+  .lang-m button{font-size:12.5px;color:rgba(255,255,255,.8);background:none;border:1px solid rgba(255,255,255,.24);
+    border-radius:2px;padding:8px 12px;cursor:pointer}
   .lang-m button[aria-current="true"]{background:var(--gold);color:#16202B;border-color:var(--gold)}
 
-  /* ---------- rtl ---------- */
+  /* drawer + modal */
+  .scrim{position:fixed;inset:0;background:rgba(8,24,40,.5);opacity:0;pointer-events:none;transition:opacity .28s;z-index:180}
+  .scrim.on{opacity:1;pointer-events:auto}
+  .drawer{position:fixed;top:0;right:0;bottom:0;width:min(430px,100%);background:var(--paper);z-index:200;
+    transform:translateX(100%);transition:transform .32s cubic-bezier(.4,0,.2,1);display:flex;flex-direction:column}
+  .drawer.on{transform:translateX(0)}
+  .dr-head{background:var(--navy);color:#fff;padding:22px 24px;display:flex;justify-content:space-between;align-items:center;flex:none}
+  .dr-head h3{font-size:16px;letter-spacing:.02em}
+  .dr-head button{background:none;border:none;color:rgba(255,255,255,.8);font-size:22px;line-height:1;cursor:pointer;padding:4px}
+  .dr-body{flex:1;overflow-y:auto;padding:22px 24px}
+  .dr-empty{font-size:13.5px;color:var(--muted);border:1px dashed var(--line);padding:26px 20px;text-align:center;line-height:1.7}
+  .dr-item{display:flex;justify-content:space-between;gap:12px;padding:14px 0;border-bottom:1px solid var(--line)}
+  .dr-item .nm{font-size:14px;font-weight:600;color:var(--navy)}
+  .dr-item .mt{font-size:11.5px;color:var(--muted);margin-top:3px}
+  .dr-item .pr{font-size:14px;font-weight:600;color:var(--navy);white-space:nowrap}
+  .dr-item .rm{background:none;border:none;color:#9A7D42;font-size:11.5px;cursor:pointer;text-decoration:underline;
+    text-underline-offset:2px;padding:0;margin-top:6px}
+  .dr-total{display:flex;justify-content:space-between;align-items:baseline;padding:18px 0 6px;font-size:15px}
+  .dr-total b{font-size:22px;color:var(--navy)}
+  .dr-fine{font-size:11.5px;color:#8B96A1;line-height:1.6;margin-bottom:16px}
+  .dr-form{margin-top:6px;border-top:1px solid var(--line);padding-top:18px}
+  .dr-form h4{font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:#9A7D42;margin-bottom:14px}
+  .field{margin-bottom:11px}
+  .field label{display:block;font-size:11.5px;color:var(--muted);margin-bottom:5px;letter-spacing:.03em}
+  .field input,.field select,.field textarea{width:100%;border:1px solid var(--line);background:#fff;padding:11px 12px;
+    font:inherit;font-size:13.5px;color:var(--ink);border-radius:2px;outline:none;transition:border-color .2s}
+  .field input:focus,.field select:focus,.field textarea:focus{border-color:var(--gold)}
+  .field textarea{resize:vertical;min-height:64px}
+  .dr-actions{display:grid;gap:8px;margin-top:14px}
+  .btn-solid{background:var(--navy);color:#fff;border:none;padding:14px;font-size:14px;font-weight:600;cursor:pointer;border-radius:2px}
+  .btn-solid:hover{background:#1A4E77}
+  .btn-out{background:none;border:1px solid var(--line);padding:13px;font-size:13.5px;cursor:pointer;border-radius:2px;color:var(--navy)}
+  .btn-out:hover{border-color:var(--gold);color:#8E6F31}
+  .dr-done{background:#fff;border:1px solid var(--line);padding:18px;margin-top:14px;font-size:13px;line-height:1.7;color:var(--muted)}
+  .dr-done b{color:var(--navy);display:block;margin-bottom:6px;font-size:14px}
+  .dr-done .links{display:grid;gap:8px;margin-top:12px}
+  .dr-done a{display:block;text-align:center;padding:12px;font-size:13.5px;font-weight:600;border-radius:2px}
+  .dr-done a.wa{background:#25D366;color:#08321A}
+  .dr-done a.em{background:var(--navy);color:#fff}
+
+  .modal{position:fixed;inset:0;z-index:210;display:flex;align-items:center;justify-content:center;padding:24px;
+    opacity:0;pointer-events:none;transition:opacity .25s}
+  .modal.on{opacity:1;pointer-events:auto}
+  .modal-box{background:#fff;width:min(760px,100%);max-height:88vh;overflow-y:auto;position:relative;
+    transform:translateY(12px);transition:transform .28s}
+  .modal.on .modal-box{transform:translateY(0)}
+  .modal-box .mimg{aspect-ratio:16/6;overflow:hidden}
+  .modal-box .mimg img{width:100%;height:100%;object-fit:cover;object-position:center 32%}
+  .mclose{position:absolute;top:12px;right:12px;width:36px;height:36px;border-radius:50%;border:none;
+    background:rgba(11,39,64,.7);color:#fff;font-size:18px;cursor:pointer;line-height:1}
+  .mbody{padding:26px 32px 30px}
+  .mbody .tagline{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:#A98B4D;font-weight:700;margin-bottom:10px}
+  .mbody h3{font-size:26px;margin-bottom:8px;color:var(--navy)}
+  .mbody .msub{font-size:13px;color:var(--muted);margin-bottom:20px}
+  .mbody .mprice{display:flex;align-items:baseline;gap:10px;padding:16px 0;border-top:1px solid var(--line);
+    border-bottom:1px solid var(--line);margin-bottom:20px}
+  .mbody .mprice b{font-size:30px;color:var(--navy)}
+  .mbody .mprice span{font-size:12px;color:#8B96A1}
+  .mbody h5{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#9A7D42;margin:18px 0 10px}
+  .mbody ul{list-style:none}
+  .mbody ul li{font-size:14px;color:#3F4C59;padding-left:18px;position:relative;margin-bottom:8px;line-height:1.6}
+  .mbody ul li:before{content:"";position:absolute;left:0;top:9px;width:5px;height:5px;border:1px solid var(--gold);border-radius:50%}
+  .mbody .excl li:before{border-color:#C6C0B4}
+  .mbody .excl li{color:#7C8895}
+  .mbody .macts{display:flex;gap:10px;margin-top:26px;flex-wrap:wrap}
+  .mbody .macts .btn-add{padding:14px 24px;font-size:14px}
+  .mbody .macts .btn-line{padding:13px 20px;font-size:13.5px}
+
+  /* rtl + type tuning */
+  [dir=rtl] .hero:before{background:linear-gradient(270deg,rgba(9,34,56,.46) 0%,rgba(9,34,56,.24) 38%,rgba(9,34,56,0) 62%,rgba(9,34,56,0) 100%),
+      linear-gradient(0deg,rgba(9,34,56,.2) 0%,rgba(9,34,56,0) 34%)}
   [dir=rtl] body{font-family:"Segoe UI",Tahoma,"Noto Sans Arabic","Dubai",Arial,sans-serif;line-height:1.85}
-  [dir=rtl] h1,[dir=rtl] h2,[dir=rtl] h3,[dir=rtl] h4{letter-spacing:0}
-  [dir=rtl] .hero h1{font-size:clamp(28px,4.2vw,50px);line-height:1.3;letter-spacing:0}
-  [dir=rtl] .eyebrow span,[dir=rtl] .kicker span,[dir=rtl] .svc-copy .no,[dir=rtl] .step .no,
-  [dir=rtl] .who .rl,[dir=rtl] .chan span,[dir=rtl] .nav,[dir=rtl] .intro figure .cap{letter-spacing:0}
+  [dir=rtl] h1,[dir=rtl] h2,[dir=rtl] h3,[dir=rtl] h4,[dir=rtl] summary{letter-spacing:0}
+  [dir=rtl] .hero h1{font-size:clamp(27px,4vw,48px);line-height:1.32}
+  [dir=rtl] .nav{letter-spacing:0}
   [dir=rtl] .q-item{border-right:none;border-left:1px solid var(--line)}
   [dir=rtl] .q-item:last-child{border-left:none}
-  [dir=rtl] .q-item .go{right:auto;left:28px}
-  [dir=rtl] .intro figure .cap{left:auto;right:0}
-  [dir=rtl] .step{border-right:none;border-left:1px solid var(--line)}
-  [dir=rtl] .step:last-child{border-left:none}
-  [dir=rtl] footer .right{text-align:left}
+  [dir=rtl] .q-item .go{right:auto;left:26px;transform:scaleX(-1)}
   [dir=rtl] .lang-menu{right:auto;left:0}
   [dir=rtl] .lang-menu button{text-align:right}
-  [dir=rtl] .lang-btn{direction:ltr}
-  [dir=rtl] .q-item .go{transform:scaleX(-1)}
-  [dir=rtl] .q-item:hover .go{transform:scaleX(-1) translateX(3px)}
-
-  /* ---------- language-specific type tuning ---------- */
-  [lang=ru] .nav{gap:20px;font-size:12.2px}
-  [lang=ru] .hero h1{font-size:clamp(26px,3.9vw,47px);line-height:1.18}
-  [lang=ru] .hero-body{max-width:760px}
-  [lang=ru] .eyebrow span,[lang=ru] .kicker span{letter-spacing:.16em}
-  [lang=ar] .hero h1{font-size:clamp(26px,3.9vw,46px);line-height:1.34}
-  [lang=ar] .nav{gap:20px;font-size:12.5px}
-  [lang=ar] .eyebrow span,[lang=ar] .kicker span{letter-spacing:0;font-weight:600}
-  [dir=rtl] .services p[style]{padding-left:0 !important;padding-right:16px !important;
-    border-left:0 !important;border-right:2px solid var(--gold) !important}
-  [dir=rtl] .list li,[dir=rtl] .q-item p,[dir=rtl] .svc-copy p,[dir=rtl] .lead,[dir=rtl] .side-card p{text-align:right}
-  [dir=rtl] .chan a,[dir=rtl] .refer-box .mail,[dir=rtl] .btn-ghost,[dir=rtl] .hero-note,
-  [dir=rtl] footer .right,[dir=rtl] .q-item p{unicode-bidi:isolate}
-  [dir=rtl] .chan a,[dir=rtl] .refer-box .mail,[dir=rtl] .btn-ghost{direction:ltr;display:inline-block}
-  [dir=rtl] footer .right{direction:ltr}
-  [dir=rtl] .chan a{text-align:left}
+  [dir=rtl] .step{border-right:none;border-left:1px solid var(--line)}
+  [dir=rtl] .step:last-child{border-left:none}
+  [dir=rtl] .drawer{right:auto;left:0;transform:translateX(-100%)}
+  [dir=rtl] .drawer.on{transform:translateX(0)}
+  [dir=rtl] .pkg-media .tag{left:auto;right:0}
+  [dir=rtl] .mclose{right:auto;left:12px}
+  [dir=rtl] .pkg-incl li{padding-left:0;padding-right:16px}
+  [dir=rtl] .pkg-incl li:before{left:auto;right:0}
+  [dir=rtl] summary{padding:20px 0 20px 34px}
+  [dir=rtl] summary:after{right:auto;left:6px}
+  [dir=rtl] .est-table th,[dir=rtl] .est-table td{text-align:right}
+  [dir=rtl] footer .right{text-align:left}
+  [dir=rtl] .chan a,[dir=rtl] .refer-box .mail{direction:ltr;display:inline-block;text-align:left}
+  [dir=rtl] .pay-steps .n,[dir=rtl] .btn,.lang-btn{direction:ltr}
+  [lang=ru] .nav{font-size:12px;gap:18px}
+  [lang=ru] .hero h1{font-size:clamp(26px,3.9vw,47px)}
+  [lang=ar] .hero h1{font-size:clamp(25px,3.8vw,45px);line-height:1.36}
   @media(max-width:900px){
     [dir=rtl] .q-item:nth-child(2n){border-left:none}
     [dir=rtl] .step:nth-child(2n){border-left:none}
@@ -344,7 +410,6 @@
 </head>
 <body>
 
-<!-- ========== HEADER ========== -->
 <header id="hdr">
   <div class="nav-inner">
     <a class="logo" href="/" aria-label="Mingxin Medical Tourism (China) — home">
@@ -352,32 +417,42 @@
       <span class="txt"><b>MINGXIN</b><span>MEDICAL TOURISM</span></span>
     </a>
     <nav class="nav">
-      <a href="#care">Services</a>
-      <a href="#how">How it works</a>
-      <a href="#arrange">What we arrange</a>
-      <a href="#clinics">For clinics</a>
-      <a href="#contact">Contact</a>
-      <a class="btn-mini" href="https://wa.me/message/CJECR4HTUTQNL1" target="_blank" rel="noopener">WhatsApp</a>
+      <a href="#packages" data-i18n="nav.packages">Packages</a>
+      <a href="#estimate" data-i18n="nav.pricing">Pricing</a>
+      <a href="#how" data-i18n="nav.how">How it works</a>
+      <a href="#scope" data-i18n="nav.scope">Scope of care</a>
+      <a href="#partners" data-i18n="nav.partners">For clinics</a>
+      <a href="#faq" data-i18n="nav.faq">FAQ</a>
+      <a class="btn-mini" href="https://wa.me/8617561693933" target="_blank" rel="noopener" data-i18n="nav.wa">WhatsApp</a>
     </nav>
-    <div class="lang" id="lang">
-      <button class="lang-btn" id="langBtn" type="button" aria-haspopup="true" aria-expanded="false">
-        <span id="langCur">EN</span><span class="car"></span>
+    <div class="hdr-right">
+      <button class="plan-btn" id="planBtn" type="button" aria-label="Open my plan">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M6 7h12l1 13H5L6 7Z"/><path d="M9 7V5a3 3 0 0 1 6 0v2"/></svg>
+        <span data-i18n="nav.plan">My plan</span>
+        <span class="cnt" id="planCnt" hidden>0</span>
       </button>
-      <ul class="lang-menu" id="langMenu" hidden>
-        <li><button type="button" data-lang="en">English</button></li>
-        <li><button type="button" data-lang="ru">Русский</button></li>
-        <li><button type="button" data-lang="ar">العربية</button></li>
-      </ul>
+      <div class="lang" id="lang">
+        <button class="lang-btn" id="langBtn" type="button" aria-haspopup="true" aria-expanded="false">
+          <span id="langCur">EN</span><span class="car"></span>
+        </button>
+        <ul class="lang-menu" id="langMenu" hidden>
+          <li><button type="button" data-lang="en">English</button></li>
+          <li><button type="button" data-lang="ru">Русский</button></li>
+          <li><button type="button" data-lang="ar">العربية</button></li>
+        </ul>
+      </div>
+      <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><span></span></button>
     </div>
-    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><span></span></button>
   </div>
   <div class="mobile-menu" id="mmenu">
-    <a href="#care">Services</a>
-    <a href="#how">How it works</a>
-    <a href="#arrange">What we arrange</a>
-    <a href="#clinics">For clinics</a>
-    <a href="#contact">Contact</a>
-    <a href="https://wa.me/message/CJECR4HTUTQNL1" target="_blank" rel="noopener">WhatsApp</a>
+    <a href="#packages" data-i18n="nav.packages">Packages</a>
+    <a href="#estimate" data-i18n="nav.pricing">Pricing</a>
+    <a href="#how" data-i18n="nav.how">How it works</a>
+    <a href="#scope" data-i18n="nav.scope">Scope of care</a>
+    <a href="#partners" data-i18n="nav.partners">For clinics</a>
+    <a href="#faq" data-i18n="nav.faq">FAQ</a>
+    <a href="#contact" data-i18n="nav.contact">Contact</a>
+    <a href="https://wa.me/8617561693933" target="_blank" rel="noopener" data-i18n="nav.wa">WhatsApp</a>
     <div class="lang-m">
       <button type="button" data-lang="en">English</button>
       <button type="button" data-lang="ru">Русский</button>
@@ -386,246 +461,382 @@
   </div>
 </header>
 
-<!-- ========== HERO ========== -->
 <section class="hero">
   <div class="wrap">
     <div class="hero-body">
-      <div class="eyebrow"><i></i><span>Medical tourism · Hainan, China</span></div>
-      <h1>Medical care in China,<br><em>arranged end to end.</em></h1>
-      <p class="sub">
-        One English-speaking coordinator handles everything — airport pickup, hospital registration,
-        consultation, examination, treatment, inpatient recovery and follow-up after you return home.
-        You never have to work out the system alone.
-      </p>
+      <div class="eyebrow"><i></i><span data-i18n="hero.eyebrow">Medical tourism · China</span></div>
+      <h1 data-i18n-html="hero.h1">Care in China,<br><em>priced before you travel.</em></h1>
+      <p class="sub" data-i18n="hero.sub">Fixed-fee service packages, itemised hospital estimates and one English-speaking coordinator — from airport pickup to the follow-up call after you are home.</p>
       <div class="hero-cta">
-        <a class="btn btn-gold" href="https://wa.me/message/CJECR4HTUTQNL1" target="_blank" rel="noopener">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 8.9 8.9 0 0 1-3.6-.8L3 20l1-4.3A8.2 8.2 0 0 1 3 11.5a8.4 8.4 0 0 1 9-8.4 8.4 8.4 0 0 1 9 8.4Z"/></svg>
-          Talk to us on WhatsApp
+        <a class="btn btn-gold" href="#packages">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 6h16M4 12h16M4 18h10"/></svg>
+          <span data-i18n="hero.cta1">Browse packages</span>
         </a>
-        <a class="btn btn-ghost" href="mailto:andrew@mingxinhealth.com">andrew@mingxinhealth.com</a>
+        <a class="btn btn-ghost" href="https://wa.me/8617561693933" target="_blank" rel="noopener" data-i18n="hero.cta2">Talk to a coordinator</a>
       </div>
-      <p class="hero-note">For international patients and referring clinics · Written quotation after case review · No payment before a plan</p>
+      <div class="hero-facts">
+        <span data-i18n="hero.f1">Fixed service fee</span>
+        <span data-i18n="hero.f2">Written plan in 48 hours</span>
+        <span data-i18n="hero.f3">No payment before a plan</span>
+        <span data-i18n="hero.f4">EN · RU · AR</span>
+      </div>
     </div>
   </div>
-  </section>
+</section>
 
-<!-- ========== QUICK LINKS ========== -->
 <div class="quick">
   <div class="quick-grid">
-    <a class="q-item" href="#care">
-      <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round"><path d="M6 3v5a4 4 0 0 0 8 0V3"/><path d="M10 12v3a5 5 0 0 0 10 0v-2"/><circle cx="20" cy="10" r="2.2"/></svg></div>
-      <h4>Medical services</h4>
-      <p>Checkups, specialist consultations, surgery and recovery.</p>
+    <a class="q-item" href="#packages">
+      <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linejoin="round"><path d="M4 8h16v11a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1Z"/><path d="M4 8l2-4h12l2 4"/><path d="M9 12h6"/></svg></div>
+      <h4 data-i18n="q1.t">Fixed-fee packages</h4>
+      <p data-i18n="q1.p">Eight programmes with a published service fee.</p>
       <span class="go">&rarr;</span>
     </a>
-    <a class="q-item" href="#care">
-      <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round"><path d="M6 3h9l4 4v13a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1Z"/><path d="M15 3v4h4"/><path d="M9 12h6M9 16h6"/></svg></div>
-      <h4>Programmes &amp; quotations</h4>
-      <p>Screening packages and a written plan before you commit.</p>
+    <a class="q-item" href="#estimate">
+      <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linejoin="round"><path d="M6 3h9l4 4v13a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1Z"/><path d="M15 3v4h4"/><path d="M9 12h6M9 16h4"/></svg></div>
+      <h4 data-i18n="q2.t">Hospital cost ranges</h4>
+      <p data-i18n="q2.p">Indicative surgery prices, itemised by department.</p>
       <span class="go">&rarr;</span>
     </a>
-    <a class="q-item" href="#clinics">
-      <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round"><path d="M4 5h10a1 1 0 0 1 1 1v7H4Z"/><path d="M15 9h4a1 1 0 0 1 1 1v6h-5"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg></div>
-      <h4>For referring clinics</h4>
-      <p>One named contact per patient, reports back in English.</p>
+    <a class="q-item" href="#how">
+      <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linejoin="round"><path d="M12 3v3M12 18v3M3 12h3M18 12h3"/><circle cx="12" cy="12" r="5"/></svg></div>
+      <h4 data-i18n="q3.t">How it works</h4>
+      <p data-i18n="q3.p">Five steps, one named coordinator throughout.</p>
       <span class="go">&rarr;</span>
     </a>
-    <a class="q-item" href="#contact">
-      <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round"><path d="M21 15a2 2 0 0 1-2 2H8l-4 3V6a2 2 0 0 1 2-2h13a2 2 0 0 1 2 2Z"/><path d="M8 9h8M8 12.5h5"/></svg></div>
-      <h4>Contact us</h4>
-      <p>WhatsApp, email, and a reply within two working days.</p>
+    <a class="q-item" href="#partners">
+      <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linejoin="round"><path d="M4 5h10a1 1 0 0 1 1 1v7H4Z"/><path d="M15 9h4a1 1 0 0 1 1 1v6h-5"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg></div>
+      <h4 data-i18n="q4.t">For referring clinics</h4>
+      <p data-i18n="q4.p">One contact per patient, reports back in English.</p>
       <span class="go">&rarr;</span>
     </a>
   </div>
 </div>
 
-<!-- ========== INTRO ========== -->
-<section class="sec intro">
-  <div class="wrap grid">
-    <div>
-      <div class="kicker"><i></i><span>Tailored to your case</span></div>
-      <h2>It starts at the airport, not at the hospital gate.</h2>
-      <p class="lead">
-        Most patients arriving in China face the same wall: registration queues, department
-        hierarchies, reports nobody translates. We remove that wall. A coordinator meets you on
-        arrival, stays with your case every day, and keeps your family briefed in plain English.
-      </p>
-      <p class="lead" style="margin-top:14px">
-        Clinical decisions belong to the hospital. Everything around them — the logistics, the
-        language, the continuity — belongs to us.
-      </p>
-    </div>
-    <figure>
-      <img src="img/arrival-900.jpg" alt="Coordinator meeting an international patient at the airport" loading="lazy">
-      <figcaption class="cap">Arrival · Hainan</figcaption>
-    </figure>
-  </div>
-</section>
-
-<!-- ========== SERVICES ========== -->
-<section class="sec services" id="care">
+<!-- PACKAGES -->
+<section class="sec packages" id="packages">
   <div class="wrap">
-    <div style="max-width:60ch;margin-bottom:64px">
-      <div class="kicker"><i></i><span>Scope of care</span></div>
-      <h2>What we can help you reach</h2>
-      <p class="lead">Indications and treatment plans are determined by the partner hospital after clinical assessment. We arrange access; we do not diagnose or promise outcomes.</p>
+    <div class="pkg-head">
+      <div>
+        <div class="kicker"><i></i><span data-i18n="pkg.kicker">Packages &amp; service fees</span></div>
+        <h2 data-i18n="pkg.h2">Pick a package. See the price before you write to us.</h2>
+        <p class="lead" data-i18n="pkg.lead">Every package below is our coordination service, charged at a fixed fee. Hospital charges — surgery, beds, drugs, implants — are quoted separately by the treating hospital after your records are reviewed.</p>
+      </div>
     </div>
 
-    <article class="svc">
-      <figure class="svc-media"><img src="img/checkup-1200.jpg" alt="Nurse checking a patient's blood pressure in a screening centre" loading="lazy"></figure>
-      <div class="svc-copy">
-        <div class="no">01 · Preventive health</div>
-        <h3>Executive health checkup</h3>
-        <p>Structured screening — imaging, laboratory panels and specialist review — sequenced over two to three days, with a written English report you can take home.</p>
-        <a class="more" href="https://wa.me/message/CJECR4HTUTQNL1" target="_blank" rel="noopener">Ask about a checkup &rarr;</a>
-      </div>
-    </article>
+    <div class="filters" id="filters">
+      <button class="on" data-filter="all" data-i18n="f.all">All packages</button>
+      <button data-filter="checkup" data-i18n="f.checkup">Health checkup</button>
+      <button data-filter="opinion" data-i18n="f.opinion">Second opinion</button>
+      <button data-filter="oncology" data-i18n="f.oncology">Cancer &amp; CAR-T</button>
+      <button data-filter="surgery" data-i18n="f.surgery">Surgery</button>
+      <button data-filter="recovery" data-i18n="f.recovery">Recovery &amp; TCM</button>
+    </div>
 
-    <article class="svc rev">
-      <figure class="svc-media"><img src="img/second-opinion-900.jpg" alt="Specialist explaining a written report to an international patient" loading="lazy"></figure>
-      <div class="svc-copy">
-        <div class="no">02 · Second opinion</div>
-        <h3>Specialist consultation &amp; second opinion</h3>
-        <p>Your existing records reviewed by a department-matched senior physician at a tertiary hospital, with the conclusions interpreted line by line.</p>
-        <a class="more" href="https://wa.me/message/CJECR4HTUTQNL1" target="_blank" rel="noopener">Send your records &rarr;</a>
-      </div>
-    </article>
+    <div class="pkg-grid" id="pkgGrid">
 
-    <article class="svc">
-      <figure class="svc-media"><img src="img/oncology-900.jpg" alt="Multidisciplinary team reviewing CT imaging with an international patient" loading="lazy"></figure>
-      <div class="svc-copy">
-        <div class="no">03 · Oncology</div>
-        <h3>Cancer care &amp; precision medicine</h3>
-        <p>Multidisciplinary review, genomic profiling where indicated, surgery, systemic therapy and CAR-T programmes — coordinated across departments rather than one appointment at a time.</p>
-        <a class="more" href="https://wa.me/message/CJECR4HTUTQNL1" target="_blank" rel="noopener">Discuss a cancer case &rarr;</a>
-      </div>
-    </article>
+      <article class="pkg" data-cat="checkup" data-id="essential" data-price="1190">
+        <div class="pkg-media"><img src="img/checkup-1200.jpg" alt="Nurse checking a patient's blood pressure" loading="lazy"><span class="tag" data-i18n="tag.checkup">Health checkup</span></div>
+        <div class="pkg-body">
+          <h3 data-i18n="p1.t">Essential Checkup — 3 days</h3>
+          <p class="pkg-sub" data-i18n="p1.s">3 days · 1 city · 2 nights</p>
+          <ul class="pkg-incl">
+            <li data-i18n="p1.i1">Airport pickup, transfers and 2 nights near the hospital</li>
+            <li data-i18n="p1.i2">Screening appointment, English interpreter for 3 days</li>
+            <li data-i18n="p1.i3">Written report in English before you fly home</li>
+          </ul>
+          <div class="pkg-foot">
+            <div class="price"><span class="cur" data-i18n="price.from">Service fee from</span><b>$1,190</b><span class="unit" data-i18n="price.unit">hospital costs separate</span></div>
+            <div class="pkg-act">
+              <button class="btn-line" data-detail="1" data-i18n="btn.details">Details</button>
+              <button class="btn-add" data-add="1" data-i18n="btn.add">Add to plan</button>
+            </div>
+          </div>
+        </div>
+      </article>
 
-    <article class="svc rev">
-      <figure class="svc-media"><img src="img/ward-1200.jpg" alt="Nurse assisting a patient walking in a hospital inpatient ward" loading="lazy"></figure>
-      <div class="svc-copy">
-        <div class="no">04 · Surgery</div>
-        <h3>Surgery &amp; inpatient care</h3>
-        <p>Pre-operative assessment, scheduling, ward coordination and daily updates to your family — including the paperwork that normally nobody explains.</p>
-        <a class="more" href="https://wa.me/message/CJECR4HTUTQNL1" target="_blank" rel="noopener">Plan a procedure &rarr;</a>
-      </div>
-    </article>
+      <article class="pkg" data-cat="checkup" data-id="executive" data-price="2390">
+        <div class="pkg-media"><img src="img/exec-checkup.jpg" alt="Nurse with a tablet in a private screening suite" loading="lazy"><span class="tag" data-i18n="tag.checkup">Health checkup</span></div>
+        <div class="pkg-body">
+          <h3 data-i18n="p2.t">Executive Checkup — 5 days</h3>
+          <p class="pkg-sub" data-i18n="p2.s">5 days · 1 city · 4 nights</p>
+          <ul class="pkg-incl">
+            <li data-i18n="p2.i1">Advanced imaging: CT, MRI and ultrasound where indicated</li>
+            <li data-i18n="p2.i2">Cardiac, tumour-marker and metabolic panels; specialist review</li>
+            <li data-i18n="p2.i3">Dedicated coordinator and a 60-minute doctor briefing</li>
+          </ul>
+          <div class="pkg-foot">
+            <div class="price"><span class="cur" data-i18n="price.from">Service fee from</span><b>$2,390</b><span class="unit" data-i18n="price.unit">hospital costs separate</span></div>
+            <div class="pkg-act">
+              <button class="btn-line" data-detail="1" data-i18n="btn.details">Details</button>
+              <button class="btn-add" data-add="1" data-i18n="btn.add">Add to plan</button>
+            </div>
+          </div>
+        </div>
+      </article>
 
-    <article class="svc">
-      <figure class="svc-media"><img src="img/rehab-1200.jpg" alt="Physiotherapist guiding a patient through knee rehabilitation" loading="lazy"></figure>
-      <div class="svc-copy">
-        <div class="no">05 · Recovery</div>
-        <h3>Rehabilitation &amp; recovery</h3>
-        <p>Post-operative physiotherapy, supervised mobility programmes and a staged return to normal activity, timed to your flight home.</p>
-        <a class="more" href="https://wa.me/message/CJECR4HTUTQNL1" target="_blank" rel="noopener">Ask about rehabilitation &rarr;</a>
-      </div>
-    </article>
+      <article class="pkg" data-cat="opinion" data-id="remote" data-price="390">
+        <div class="pkg-media"><img src="img/second-opinion-900.jpg" alt="Specialist explaining a written report" loading="lazy"><span class="tag" data-i18n="tag.opinion">Second opinion</span></div>
+        <div class="pkg-body">
+          <h3 data-i18n="p3.t">Remote Second Opinion</h3>
+          <p class="pkg-sub" data-i18n="p3.s">No travel · 5–7 working days</p>
+          <ul class="pkg-incl">
+            <li data-i18n="p3.i1">Records translated and matched to the right department</li>
+            <li data-i18n="p3.i2">Written opinion from a senior physician at a tertiary hospital</li>
+            <li data-i18n="p3.i3">30-minute video call with interpretation</li>
+          </ul>
+          <div class="pkg-foot">
+            <div class="price"><span class="cur" data-i18n="price.from">Service fee from</span><b>$390</b><span class="unit" data-i18n="price.unit">hospital costs separate</span></div>
+            <div class="pkg-act">
+              <button class="btn-line" data-detail="1" data-i18n="btn.details">Details</button>
+              <button class="btn-add" data-add="1" data-i18n="btn.add">Add to plan</button>
+            </div>
+          </div>
+        </div>
+      </article>
 
-    <article class="svc rev">
-      <figure class="svc-media"><img src="img/tcm-1200.jpg" alt="Traditional Chinese medicine practitioner placing acupuncture needles" loading="lazy"></figure>
-      <div class="svc-copy">
-        <div class="no">06 · Traditional medicine</div>
-        <h3>Chinese medicine &amp; wellness</h3>
-        <p>Acupuncture, tuina and herbal consultation alongside conventional treatment, at licensed hospitals rather than commercial spas.</p>
-        <a class="more" href="https://wa.me/message/CJECR4HTUTQNL1" target="_blank" rel="noopener">Ask about TCM &rarr;</a>
-      </div>
-    </article>
+      <article class="pkg" data-cat="opinion" data-id="inperson" data-price="1890">
+        <div class="pkg-media"><img src="img/oncology-900.jpg" alt="Multidisciplinary team reviewing imaging" loading="lazy"><span class="tag" data-i18n="tag.opinion">Second opinion</span></div>
+        <div class="pkg-body">
+          <h3 data-i18n="p4.t">In-China Second Opinion — 4 days</h3>
+          <p class="pkg-sub" data-i18n="p4.s">4 days · 1 city · 3 nights</p>
+          <ul class="pkg-incl">
+            <li data-i18n="p4.i1">Face-to-face review at a tertiary hospital, up to 3 departments</li>
+            <li data-i18n="p4.i2">Repeat imaging and labs arranged on the same trip</li>
+            <li data-i18n="p4.i3">Written plan with treatment options and cost range</li>
+          </ul>
+          <div class="pkg-foot">
+            <div class="price"><span class="cur" data-i18n="price.from">Service fee from</span><b>$1,890</b><span class="unit" data-i18n="price.unit">hospital costs separate</span></div>
+            <div class="pkg-act">
+              <button class="btn-line" data-detail="1" data-i18n="btn.details">Details</button>
+              <button class="btn-add" data-add="1" data-i18n="btn.add">Add to plan</button>
+            </div>
+          </div>
+        </div>
+      </article>
 
-    <p style="margin-top:56px;font-size:12.5px;color:#7C8895;max-width:80ch;padding-left:16px;border-left:2px solid var(--gold)">
-      Partner hospitals commonly assess oncology, cardiovascular care, orthopaedics, stem cell therapy and
-      CAR-T programmes. Availability, eligibility and protocol are decided by the treating hospital, not by us.
-    </p>
+      <article class="pkg" data-cat="oncology" data-id="mdt" data-price="3900">
+        <div class="pkg-media"><img src="img/ward-1200.jpg" alt="Nurse assisting a patient in an inpatient ward" loading="lazy"><span class="tag" data-i18n="tag.oncology">Cancer &amp; CAR-T</span></div>
+        <div class="pkg-body">
+          <h3 data-i18n="p5.t">Oncology MDT Package — 10 days</h3>
+          <p class="pkg-sub" data-i18n="p5.s">10 days · 1 city · 9 nights</p>
+          <ul class="pkg-incl">
+            <li data-i18n="p5.i1">Multidisciplinary review with surgery, medical and radiation oncology</li>
+            <li data-i18n="p5.i2">Genomic profiling coordinated where clinically indicated</li>
+            <li data-i18n="p5.i3">Daily coordinator, family updates and English discharge plan</li>
+          </ul>
+          <div class="pkg-foot">
+            <div class="price"><span class="cur" data-i18n="price.from">Service fee from</span><b>$3,900</b><span class="unit" data-i18n="price.unit">hospital costs separate</span></div>
+            <div class="pkg-act">
+              <button class="btn-line" data-detail="1" data-i18n="btn.details">Details</button>
+              <button class="btn-add" data-add="1" data-i18n="btn.add">Add to plan</button>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="pkg" data-cat="oncology" data-id="cart" data-price="6900">
+        <div class="pkg-media"><img src="img/cart-ward.jpg" alt="Nurse at a day-care infusion ward" loading="lazy"><span class="tag" data-i18n="tag.oncology">Cancer &amp; CAR-T</span></div>
+        <div class="pkg-body">
+          <h3 data-i18n="p6.t">CAR-T Programme Coordination — 30 days</h3>
+          <p class="pkg-sub" data-i18n="p6.s">30 days · 1 city · long stay</p>
+          <ul class="pkg-incl">
+            <li data-i18n="p6.i1">Eligibility review, product availability check and scheduling</li>
+            <li data-i18n="p6.i2">Apheresis, infusion and cytokine-monitoring phase coordination</li>
+            <li data-i18n="p6.i3">Apartment booking, caregiver support and 24/7 hotline</li>
+          </ul>
+          <div class="pkg-foot">
+            <div class="price"><span class="cur" data-i18n="price.from">Service fee from</span><b>$6,900</b><span class="unit" data-i18n="price.unit">hospital costs separate</span></div>
+            <div class="pkg-act">
+              <button class="btn-line" data-detail="1" data-i18n="btn.details">Details</button>
+              <button class="btn-add" data-add="1" data-i18n="btn.add">Add to plan</button>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="pkg" data-cat="surgery" data-id="surgery" data-price="2900">
+        <div class="pkg-media"><img src="img/surgery.jpg" alt="Surgical team in a modern operating theatre" loading="lazy"><span class="tag" data-i18n="tag.surgery">Surgery</span></div>
+        <div class="pkg-body">
+          <h3 data-i18n="p7.t">Surgery Coordination — per procedure</h3>
+          <p class="pkg-sub" data-i18n="p7.s">7–14 days · 1 city</p>
+          <ul class="pkg-incl">
+            <li data-i18n="p7.i1">Pre-operative assessment, surgeon matching and scheduling</li>
+            <li data-i18n="p7.i2">Hospital registration, deposit handling and ward coordination</li>
+            <li data-i18n="p7.i3">Interpreter at every consent, round and discharge conversation</li>
+          </ul>
+          <div class="pkg-foot">
+            <div class="price"><span class="cur" data-i18n="price.from">Service fee from</span><b>$2,900</b><span class="unit" data-i18n="price.unit">hospital costs separate</span></div>
+            <div class="pkg-act">
+              <button class="btn-line" data-detail="1" data-i18n="btn.details">Details</button>
+              <button class="btn-add" data-add="1" data-i18n="btn.add">Add to plan</button>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="pkg" data-cat="recovery" data-id="tcm" data-price="2450">
+        <div class="pkg-media"><img src="img/tcm-1200.jpg" alt="Traditional Chinese medicine practitioner placing needles" loading="lazy"><span class="tag" data-i18n="tag.recovery">Recovery &amp; TCM</span></div>
+        <div class="pkg-body">
+          <h3 data-i18n="p8.t">TCM &amp; Rehabilitation — 14 days</h3>
+          <p class="pkg-sub" data-i18n="p8.s">14 days · 1 city · 13 nights</p>
+          <ul class="pkg-incl">
+            <li data-i18n="p8.i1">Post-operative physiotherapy and supervised mobility programme</li>
+            <li data-i18n="p8.i2">Acupuncture, tuina and herbal consultation at a licensed hospital</li>
+            <li data-i18n="p8.i3">Weekly progress notes in English and a home exercise plan</li>
+          </ul>
+          <div class="pkg-foot">
+            <div class="price"><span class="cur" data-i18n="price.from">Service fee from</span><b>$2,450</b><span class="unit" data-i18n="price.unit">hospital costs separate</span></div>
+            <div class="pkg-act">
+              <button class="btn-line" data-detail="1" data-i18n="btn.details">Details</button>
+              <button class="btn-add" data-add="1" data-i18n="btn.add">Add to plan</button>
+            </div>
+          </div>
+        </div>
+      </article>
+
+    </div>
+
+    <p class="pkg-note" data-i18n="pkg.note">Service fees cover coordination, interpretation and logistics only. Medical fees are set and collected by the partner hospital, and are quoted after your records are reviewed. Packages can be combined; a written quotation is issued before any payment.</p>
   </div>
 </section>
 
-<!-- ========== PROCESS ========== -->
-<section class="sec process" id="how">
-  <div class="wrap">
-    <div class="process-head">
-      <div class="kicker"><i></i><span>The journey</span></div>
-      <h2>Five steps, one person holding the thread</h2>
-      <p class="lead">From the moment your flight lands to the follow-up call after you are home, the same coordinator stays with your case.</p>
-    </div>
-    <div class="steps">
-      <div class="step"><div class="no">01</div><h4>Arrival &amp; pickup</h4><p>Airport pickup, transfer to accommodation, SIM and payment setup, and a first briefing on what happens next.</p></div>
-      <div class="step"><div class="no">02</div><h4>Registration</h4><p>Hospital registration, department matching and an in-person consultation with the specialist, interpreted line by line.</p></div>
-      <div class="step"><div class="no">03</div><h4>Examination</h4><p>Imaging, laboratory work and specialist review, sequenced to avoid repeat tests and unnecessary waiting.</p></div>
-      <div class="step"><div class="no">04</div><h4>Treatment</h4><p>Surgery or therapy, inpatient stay, nursing coordination and rehabilitation, with daily updates to your family.</p></div>
-      <div class="step"><div class="no">05</div><h4>Discharge &amp; follow-up</h4><p>English discharge summary, medication plan, return transfer, and scheduled follow-up once you are home.</p></div>
-    </div>
-  </div>
-</section>
-
-<!-- ========== ARRANGE ========== -->
-<section class="sec arrange" id="arrange">
-  <div class="wrap grid">
+<!-- ESTIMATE -->
+<section class="sec estimate" id="estimate">
+  <div class="wrap est-grid">
     <div>
-      <div class="kicker"><i></i><span>What we arrange</span></div>
-      <h2>Everything around the medical care</h2>
-      <p class="lead">Clinical decisions belong to the hospital. Everything that surrounds them belongs to us.</p>
-      <ul class="list">
-        <li><span class="tick"></span>Airport pickup and all ground transfers</li>
-        <li><span class="tick"></span>Hospital registration and appointment booking</li>
-        <li><span class="tick"></span>English interpretation at every consultation</li>
-        <li><span class="tick"></span>Medical record translation and case summary</li>
-        <li><span class="tick"></span>Accommodation near the hospital</li>
-        <li><span class="tick"></span>Inpatient coordination and family updates</li>
-        <li><span class="tick"></span>Discharge documents and medication plan in English</li>
-        <li><span class="tick"></span>Follow-up scheduling after you return home</li>
+      <div class="kicker"><i></i><span data-i18n="est.kicker">What the hospital charges</span></div>
+      <h2 data-i18n="est.h2">Indicative surgical costs, in US dollars</h2>
+      <p class="lead" data-i18n="est.lead">Ranges below are hospital charges at a tertiary public hospital international department: pre-operative work-up, surgery, anaesthesia, 5–10 days inpatient care and routine pathology. They exclude our service fee, flights and extended stay.</p>
+      <ul class="pay-steps">
+        <li><span class="n">1</span><span data-i18n="est.p1">Written plan and itemised estimate within 48 hours of receiving records.</span></li>
+        <li><span class="n">2</span><span data-i18n="est.p2">30% of the service fee reserves the date; the remaining service fee is settled on arrival. Hospital charges are paid by you directly to the hospital.</span></li>
+        <li><span class="n">3</span><span data-i18n="est.p3">If the surgical plan changes, the hospital re-quotes before the procedure — never after.</span></li>
       </ul>
     </div>
-    <div class="side-card">
-      <h3>How a case starts</h3>
-      <p>Send us the diagnosis, the latest imaging and lab reports, and what you are hoping to achieve. We review them with the relevant department before quoting anything.</p>
-      <div class="rule"></div>
-      <p>You receive a written plan: which hospital, which department, what is included, the estimated cost range, and how long you need to stay in China.</p>
-      <div class="rule"></div>
-      <p class="last">Only after you accept that plan do we ask for a deposit. No plan, no payment.</p>
+    <div>
+      <table class="est-table">
+        <thead><tr>
+          <th data-i18n="est.th1">Procedure</th>
+          <th data-i18n="est.th2">Public ward</th>
+          <th data-i18n="est.th3">International dept.</th>
+        </tr></thead>
+        <tbody>
+          <tr><td data-i18n="est.r1">Thyroid surgery</td><td>$4k–9k</td><td>$10k–18k</td></tr>
+          <tr><td data-i18n="est.r2">Breast cancer surgery</td><td>$7k–14k</td><td>$16k–26k</td></tr>
+          <tr><td data-i18n="est.r3">Colorectal cancer surgery</td><td>$10k–20k</td><td>$20k–34k</td></tr>
+          <tr><td data-i18n="est.r4">Gastrectomy (stomach cancer)</td><td>$12k–22k</td><td>$22k–34k</td></tr>
+          <tr><td data-i18n="est.r5">Lung cancer, thoracoscopic</td><td>$13k–25k</td><td>$24k–38k</td></tr>
+          <tr><td data-i18n="est.r6">Liver resection</td><td>$15k–28k</td><td>$22k–40k</td></tr>
+          <tr><td data-i18n="est.r7">Whipple procedure</td><td>$18k–35k</td><td>$32k–52k</td></tr>
+          <tr><td data-i18n="est.r8">CAR-T, full cycle</td><td colspan="2">$165k–255k</td></tr>
+        </tbody>
+      </table>
+      <p class="pkg-note" style="margin-top:18px" data-i18n="est.note">Indicative only, based on 2025–2026 published and quoted prices. Final figures depend on the hospital, the stage of disease and complications. Add a 30% contingency for complex cases.</p>
     </div>
   </div>
 </section>
 
-<!-- ========== CLINICS ========== -->
-<section class="sec clinics" id="clinics">
+<!-- PROCESS -->
+<section class="sec process" id="how">
+  <div class="wrap">
+    <div style="max-width:60ch">
+      <div class="kicker"><i></i><span data-i18n="how.kicker">The journey</span></div>
+      <h2 data-i18n="how.h2">Five steps, one person holding the thread</h2>
+      <p class="lead" data-i18n="how.lead">From the moment your flight lands to the follow-up call after you are home, the same coordinator stays with your case.</p>
+    </div>
+    <div class="steps">
+      <div class="step"><div class="no">01</div><h4 data-i18n="how.s1t">Arrival &amp; pickup</h4><p data-i18n="how.s1p">Airport pickup, transfer to accommodation, SIM and payment setup, and a first briefing.</p></div>
+      <div class="step"><div class="no">02</div><h4 data-i18n="how.s2t">Registration</h4><p data-i18n="how.s2p">Hospital registration, department matching and an interpreted consultation.</p></div>
+      <div class="step"><div class="no">03</div><h4 data-i18n="how.s3t">Examination</h4><p data-i18n="how.s3p">Imaging and laboratory work sequenced to avoid repeat tests and waiting.</p></div>
+      <div class="step"><div class="no">04</div><h4 data-i18n="how.s4t">Treatment</h4><p data-i18n="how.s4p">Surgery or therapy, inpatient stay and rehabilitation, with daily family updates.</p></div>
+      <div class="step"><div class="no">05</div><h4 data-i18n="how.s5t">Discharge &amp; follow-up</h4><p data-i18n="how.s5p">English discharge summary, medication plan, return transfer and scheduled follow-up.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- SCOPE -->
+<section class="sec scope" id="scope">
+  <div class="wrap">
+    <div style="max-width:60ch">
+      <div class="kicker"><i></i><span data-i18n="scope.kicker">Scope of care</span></div>
+      <h2 data-i18n="scope.h2">What we can help you reach</h2>
+      <p class="lead" data-i18n="scope.lead">Indications and treatment plans are determined by the partner hospital after clinical assessment. We arrange access; we do not diagnose or promise outcomes.</p>
+    </div>
+    <div class="scope-grid">
+      <div class="sc"><div class="n">01</div><h4 data-i18n="scope.1t">Executive health checkup</h4><p data-i18n="scope.1p">Structured screening over two to three days, with a written English report you can take home.</p></div>
+      <div class="sc"><div class="n">02</div><h4 data-i18n="scope.2t">Second opinion</h4><p data-i18n="scope.2p">Your records reviewed by a department-matched senior physician, interpreted line by line.</p></div>
+      <div class="sc"><div class="n">03</div><h4 data-i18n="scope.3t">Cancer &amp; precision medicine</h4><p data-i18n="scope.3p">MDT review, genomic profiling, surgery, systemic therapy and CAR-T programmes.</p></div>
+      <div class="sc"><div class="n">04</div><h4 data-i18n="scope.4t">Surgery &amp; inpatient care</h4><p data-i18n="scope.4p">Pre-operative assessment, scheduling, ward coordination and daily family updates.</p></div>
+      <div class="sc"><div class="n">05</div><h4 data-i18n="scope.5t">Rehabilitation</h4><p data-i18n="scope.5p">Post-operative physiotherapy and a staged return to activity, timed to your flight home.</p></div>
+      <div class="sc"><div class="n">06</div><h4 data-i18n="scope.6t">Chinese medicine</h4><p data-i18n="scope.6p">Acupuncture, tuina and herbal consultation at licensed hospitals, not commercial spas.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- PARTNERS -->
+<section class="sec partners" id="partners">
   <div class="wrap grid">
     <div>
-      <div class="kicker"><i></i><span>For referring clinics</span></div>
-      <h2>A single point of contact for your outbound cases</h2>
-      <p class="lead">If you refer patients to China, you need a partner who answers, reports back, and does not lose the thread after discharge.</p>
+      <div class="kicker"><i></i><span data-i18n="pa.kicker">For referring clinics</span></div>
+      <h2 data-i18n="pa.h2">A single point of contact for your outbound cases</h2>
+      <p class="lead" data-i18n="pa.lead">If you refer patients to China, you need a partner who answers, reports back, and does not lose the thread after discharge.</p>
       <ul class="list">
-        <li><span class="tick"></span>One named coordinator per referred patient</li>
-        <li><span class="tick"></span>Written case review before travel is booked</li>
-        <li><span class="tick"></span>Structured progress updates during the stay</li>
-        <li><span class="tick"></span>English discharge summary within 5 working days</li>
-        <li><span class="tick"></span>Follow-up notes sent back to your clinic</li>
+        <li><span class="tick"></span><span data-i18n="pa.l1">One named coordinator per referred patient</span></li>
+        <li><span class="tick"></span><span data-i18n="pa.l2">Written case review before travel is booked</span></li>
+        <li><span class="tick"></span><span data-i18n="pa.l3">Structured progress updates during the stay</span></li>
+        <li><span class="tick"></span><span data-i18n="pa.l4">English discharge summary within 5 working days</span></li>
+        <li><span class="tick"></span><span data-i18n="pa.l5">Follow-up notes sent back to your clinic</span></li>
       </ul>
     </div>
     <div class="refer-box">
-      <h3>Send a case</h3>
-      <p>Email the diagnosis and the latest reports. We reply within two working days with a preliminary view on feasibility, timeline and cost range.</p>
+      <h3 data-i18n="pa.boxt">Send a case</h3>
+      <p data-i18n="pa.boxp">Email the diagnosis and the latest reports. We reply within two working days with a preliminary view on feasibility, timeline and cost range.</p>
       <a class="mail" href="mailto:referrals@mingxinhealth.com">referrals@mingxinhealth.com</a>
     </div>
   </div>
 </section>
 
-<!-- ========== CONTACT ========== -->
+<!-- FAQ -->
+<section class="sec faq" id="faq">
+  <div class="wrap">
+    <div class="kicker"><i></i><span data-i18n="faq.kicker">Questions</span></div>
+    <h2 data-i18n="faq.h2">What patients ask before paying</h2>
+    <div class="faq-list">
+      <details open><summary data-i18n="faq.q1">Is the package price the full cost of treatment?</summary>
+        <p data-i18n="faq.a1">No. The package price is our fixed service fee — coordination, interpretation, transfers and logistics. Hospital charges are separate and are quoted by the hospital after your records are reviewed. You will always see both figures before you commit.</p></details>
+      <details><summary data-i18n="faq.q2">When do I pay, and how?</summary>
+        <p data-i18n="faq.a2">Nothing is payable until you receive a written plan. After you accept it, 30% of the service fee reserves your dates, and the rest of the service fee is due on arrival. Hospital charges never pass through us — you pay the hospital directly on admission, by card, transfer or cash. Our invoice covers our service fee only.</p></details>
+      <details><summary data-i18n="faq.q3">What if the treatment plan changes after I arrive?</summary>
+        <p data-i18n="faq.a3">The hospital re-quotes before any procedure — never after. The service fee stays unchanged unless the scope of coordination changes, and any change is agreed with you in writing first.</p></details>
+      <details><summary data-i18n="faq.q4">Do you help with the visa?</summary>
+        <p data-i18n="faq.a4">Yes. We issue an invitation letter and hospital appointment confirmation for a medical (M) visa, and provide a document checklist for your local Chinese embassy. Visa decisions remain with the embassy.</p></details>
+      <details><summary data-i18n="faq.q5">Which languages do you interpret?</summary>
+        <p data-i18n="faq.a5">English, Russian and Arabic as standard, with other languages arranged on request. Interpretation covers consultations, consent, ward rounds and discharge — not just the first appointment.</p></details>
+      <details><summary data-i18n="faq.q6">Can I cancel?</summary>
+        <p data-i18n="faq.a6">Yes. Cancel more than 14 days before arrival for a full refund of the deposit, less bank charges. Within 14 days, the deposit is credited against a future date within 12 months.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
 <section class="sec contact" id="contact">
   <div class="wrap">
     <div class="contact-card">
       <div class="contact-left">
-        <div class="kicker"><i></i><span>Start here</span></div>
-        <h2>Start with a message, not a payment</h2>
-        <p>Tell us the condition, the country you are travelling from, and roughly when you could come. We will tell you honestly whether China is the right place for your case.</p>
+        <div class="kicker"><i></i><span data-i18n="ct.kicker">Start here</span></div>
+        <h2 data-i18n="ct.h2">Start with a message, not a payment</h2>
+        <p data-i18n="ct.p">Tell us the condition, the country you are travelling from, and roughly when you could come. We will tell you honestly whether China is the right place for your case.</p>
         <div class="who">
           <div class="nm">Andrew Guo</div>
-          <div class="rl">Founder &amp; General Manager</div>
+          <div class="rl" data-i18n="ct.rl">Founder &amp; General Manager</div>
         </div>
       </div>
       <div class="contact-right">
-        <div class="chan"><span>WhatsApp</span><a href="https://wa.me/message/CJECR4HTUTQNL1" target="_blank" rel="noopener">+86 175 6169 3933</a></div>
-        <div class="chan"><span>Email</span><a href="mailto:andrew@mingxinhealth.com">andrew@mingxinhealth.com</a></div>
-        <div class="chan"><span>Referring clinics</span><a href="mailto:referrals@mingxinhealth.com">referrals@mingxinhealth.com</a></div>
-        <p class="resp">Replies within 2 working days. Please do not send urgent or emergency cases — contact local emergency services first.</p>
+        <div class="chan"><span data-i18n="ct.wa">WhatsApp</span><a href="https://wa.me/8617561693933" target="_blank" rel="noopener">+86 175 6169 3933</a></div>
+        <div class="chan"><span data-i18n="ct.em">Email</span><a href="mailto:andrew@mingxinhealth.com">andrew@mingxinhealth.com</a></div>
+        <div class="chan"><span data-i18n="ct.ref">Referring clinics</span><a href="mailto:referrals@mingxinhealth.com">referrals@mingxinhealth.com</a></div>
+        <p class="resp" data-i18n="ct.resp">Replies within 2 working days. Please do not send urgent or emergency cases — contact local emergency services first.</p>
       </div>
     </div>
   </div>
@@ -639,10 +850,10 @@
           <img src="img/mark-dark.png" alt="Mingxin mark" loading="lazy">
           <span class="logo-txt"><b>MINGXIN</b><span>MEDICAL TOURISM</span></span>
         </a>
-        <p style="margin-top:18px"><strong style="color:#D5E1EC">Mingxin Medical Tourism (China)</strong><br>
-        Medical travel arrangement services for international patients and referring clinics.<br>
-        Contracting and invoicing entity: 中泰明昕（海南）科技有限公司.</p>
-        <p class="fine">We arrange travel, access, interpretation and coordination. Diagnosis, treatment and clinical decisions are made by the partner hospitals. No outcome is guaranteed. Information on this site is not medical advice.</p>
+        <p style="margin-top:16px"><strong style="color:#D5E1EC">Mingxin Medical Tourism (China)</strong><br>
+        <span data-i18n="ft.line">Medical travel arrangement services for international patients and referring clinics.</span><br>
+        <span data-i18n="ft.entity">Contracting and invoicing entity: 中泰明昕（海南）科技有限公司.</span></p>
+        <p class="fine" data-i18n="ft.fine">We arrange travel, access, interpretation and coordination. Diagnosis, treatment and clinical decisions are made by the partner hospitals. No outcome is guaranteed. Information on this site is not medical advice. Hospital charges are paid directly to the hospital; our invoice covers our service fee only.</p>
       </div>
       <div class="right">
         <p>&copy; 2026 Mingxin Medical Tourism</p>
@@ -652,26 +863,24 @@
   </div>
 </footer>
 
-<script>
-(function(){
-  var hdr=document.getElementById('hdr');
-  var onScroll=function(){ hdr.classList.toggle('scrolled', window.scrollY>10); };
-  window.addEventListener('scroll', onScroll, {passive:true}); onScroll();
+<div class="scrim" id="scrim"></div>
 
-  var b=document.getElementById('burger'), m=document.getElementById('mmenu');
-  b.addEventListener('click', function(){
-    var open=m.classList.toggle('open');
-    b.setAttribute('aria-expanded', open? 'true':'false');
-  });
-  m.addEventListener('click', function(e){
-    if(e.target.tagName==='A'){ m.classList.remove('open'); b.setAttribute('aria-expanded','false'); }
-  });
-})();
-</script>
+<!-- DRAWER -->
+<aside class="drawer" id="drawer" aria-hidden="true">
+  <div class="dr-head">
+    <h3 data-i18n="dr.title">My plan</h3>
+    <button id="drClose" type="button" aria-label="Close">&times;</button>
+  </div>
+  <div class="dr-body" id="drBody"></div>
+</aside>
+
+<!-- MODAL -->
+<div class="modal" id="modal" aria-hidden="true">
+  <div class="modal-box" id="modalBox"></div>
+</div>
+
 <script src="i18n.js"></script>
 <script src="lang.js"></script>
+<script src="app.js"></script>
 </body>
 </html>
-
-
-
