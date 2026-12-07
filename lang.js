@@ -98,6 +98,8 @@
       }
     });
     menu.addEventListener("click", function (e) {
+      var pick = e.target.closest ? e.target.closest("[data-lang]") : null;
+      if (pick) apply(pick.getAttribute("data-lang"));
       e.stopPropagation();
       menu.setAttribute("hidden", "");
       btn.setAttribute("aria-expanded", "false");
