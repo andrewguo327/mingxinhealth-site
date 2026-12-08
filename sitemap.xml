@@ -7,8 +7,28 @@
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://mingxinhealth.com/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://mingxinhealth.com/?lang=ru"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://mingxinhealth.com/?lang=ar"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mingxinhealth.com/ru/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mingxinhealth.com/ar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mingxinhealth.com/"/>
+  </url>
+  <url>
+    <loc>https://mingxinhealth.com/ru/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mingxinhealth.com/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mingxinhealth.com/ru/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mingxinhealth.com/ar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mingxinhealth.com/"/>
+  </url>
+  <url>
+    <loc>https://mingxinhealth.com/ar/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mingxinhealth.com/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mingxinhealth.com/ru/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mingxinhealth.com/ar/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mingxinhealth.com/"/>
   </url>
 </urlset>

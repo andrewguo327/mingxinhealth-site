@@ -1,34 +1,37 @@
-/* Mingxin language switch: EN / RU / AR with RTL handling.
-   Copies of the English source are captured before the first translation,
-   so switching back to EN always restores exactly what the HTML says. */
+/* Mingxin language routing.
+   Three static pages now exist: / (English), /ru/ (Russian), /ar/ (Arabic).
+   The language of a page is decided by its URL path only. localStorage is no
+   longer read to choose a language, and no page is rewritten to ?lang=... .
+   The dropdown still exists; picking a language navigates to that page. */
 (function () {
   "use strict";
 
   var MT = window.MX_I18N || {};
   var LANGS = ["en", "ru", "ar"];
   var CODE = { en: "EN", ru: "RU", ar: "AR" };
-  var KEY = "mx_lang";
+  var PATHS = { en: "/", ru: "/ru/", ar: "/ar/" };
   var htmlEl = document.documentElement;
   var current = "en";
-  var enText = [];
-  var enHTML = [];
 
-  function nodes(attr) {
-    return Array.prototype.slice.call(document.querySelectorAll("[" + attr + "]"));
+  function langFromPath(path) {
+    if (/^\/ru(\/|$)/.test(path)) return "ru";
+    if (/^\/ar(\/|$)/.test(path)) return "ar";
+    return "en";
   }
 
-  function collect() {
-    enText = nodes("data-i18n").map(function (el) { return el.textContent; });
-    enHTML = nodes("data-i18n-html").map(function (el) { return el.innerHTML; });
-  }
-
-  function fromUrl() {
+  /* Legacy links: /?lang=ru and /?lang=ar. GitHub Pages cannot send a 301,
+     so this is a client-side replace. It only acts on the English homepage,
+     which guarantees there is no redirect loop. */
+  function legacyRedirect() {
     var m = /[?&]lang=(en|ru|ar)\b/.exec(location.search);
-    return m ? m[1] : "";
-  }
-
-  function stored() {
-    try { var v = localStorage.getItem(KEY); return LANGS.indexOf(v) > -1 ? v : ""; } catch (e) { return ""; }
+    if (!m) return false;
+    var p = location.pathname;
+    if (p !== "/" && p !== "/index.html") return false;
+    if (m[1] === "ru" || m[1] === "ar") {
+      location.replace(PATHS[m[1]] + (location.hash || ""));
+      return true;
+    }
+    return false;
   }
 
   function tr(lang, key) {
@@ -38,43 +41,50 @@
     return Object.prototype.hasOwnProperty.call(d, key) ? d[key] : "";
   }
 
-  function apply(lang) {
-    current = LANGS.indexOf(lang) > -1 ? lang : "en";
-    var textNodes = nodes("data-i18n");
-    textNodes.forEach(function (el, i) {
-      var key = el.getAttribute("data-i18n");
-      var v = tr(current, key);
-      el.textContent = v || enText[i] || "";
+  /* Safety net only. /ru/ and /ar/ ship with translated text already present
+     in the HTML; this fills any node that still has no server-side text. */
+  function paint(lang) {
+    if (lang === "en") return;
+    document.querySelectorAll("[data-i18n]").forEach(function (el) {
+      var v = tr(lang, el.getAttribute("data-i18n"));
+      if (v) el.textContent = v;
     });
-    var htmlNodes = nodes("data-i18n-html");
-    htmlNodes.forEach(function (el, i) {
-      var key = el.getAttribute("data-i18n-html");
-      var v = tr(current, key);
-      el.innerHTML = v || enHTML[i] || "";
+    document.querySelectorAll("[data-i18n-html]").forEach(function (el) {
+      var v = tr(lang, el.getAttribute("data-i18n-html"));
+      if (v) el.innerHTML = v;
     });
-    htmlEl.setAttribute("lang", current);
-    htmlEl.setAttribute("dir", current === "ar" ? "rtl" : "ltr");
+  }
+
+  function syncUi(lang) {
+    htmlEl.setAttribute("lang", lang);
+    htmlEl.setAttribute("dir", lang === "ar" ? "rtl" : "ltr");
     var cur = document.getElementById("langCur");
-    if (cur) cur.textContent = CODE[current];
+    if (cur) cur.textContent = CODE[lang];
     document.querySelectorAll("[data-lang]").forEach(function (b) {
-      b.setAttribute("aria-current", b.getAttribute("data-lang") === current ? "true" : "false");
+      b.setAttribute("aria-current", b.getAttribute("data-lang") === lang ? "true" : "false");
     });
-    try { localStorage.setItem(KEY, current); } catch (e) {}
-    try {
-      var url = current === "en" ? location.pathname + location.hash
-        : location.pathname + "?lang=" + current + location.hash;
-      history.replaceState(null, "", url);
-    } catch (e) {}
-    document.dispatchEvent(new CustomEvent("mxlang", { detail: { lang: current } }));
+  }
+
+  function go(lang) {
+    if (LANGS.indexOf(lang) < 0 || lang === current) return;
+    location.assign(PATHS[lang] + (location.hash || ""));
   }
 
   window.MXLANG = {
     get: function () { return current; },
-    set: function (l) { apply(l); },
+    page: function (l) { return PATHS[l] || PATHS.en; },
+    set: function (l) { go(l); },
     t: function (key, fallback) { return tr(current, key) || fallback || ""; }
   };
 
-  /* dropdown */
+  function closeMenu() {
+    var btn = document.getElementById("langBtn");
+    var menu = document.getElementById("langMenu");
+    if (!btn || !menu) return;
+    menu.setAttribute("hidden", "");
+    btn.setAttribute("aria-expanded", "false");
+  }
+
   function initDropdown() {
     var btn = document.getElementById("langBtn");
     var menu = document.getElementById("langMenu");
@@ -86,36 +96,32 @@
       btn.setAttribute("aria-expanded", open ? "true" : "false");
     });
     document.addEventListener("click", function (e) {
-      if (!menu.hasAttribute("hidden") && !menu.contains(e.target) && e.target !== btn) {
-        menu.setAttribute("hidden", "");
-        btn.setAttribute("aria-expanded", "false");
-      }
+      if (!menu.hasAttribute("hidden") && !menu.contains(e.target) && e.target !== btn) closeMenu();
     });
     document.addEventListener("keydown", function (e) {
-      if (e.key === "Escape" && !menu.hasAttribute("hidden")) {
-        menu.setAttribute("hidden", "");
-        btn.setAttribute("aria-expanded", "false");
-      }
+      if (e.key === "Escape") closeMenu();
     });
     menu.addEventListener("click", function (e) {
       var pick = e.target.closest ? e.target.closest("[data-lang]") : null;
-      if (pick) apply(pick.getAttribute("data-lang"));
       e.stopPropagation();
-      menu.setAttribute("hidden", "");
-      btn.setAttribute("aria-expanded", "false");
+      closeMenu();
+      if (pick) go(pick.getAttribute("data-lang"));
     });
   }
 
   function init() {
-    collect();
+    current = langFromPath(location.pathname);
+    paint(current);
+    syncUi(current);
     initDropdown();
     document.addEventListener("click", function (e) {
       var b = e.target.closest ? e.target.closest("[data-lang]") : null;
-      if (b) { apply(b.getAttribute("data-lang")); }
+      if (b) { closeMenu(); go(b.getAttribute("data-lang")); }
     });
-    var start = fromUrl() || stored() || "en";
-    apply(start);
+    document.dispatchEvent(new CustomEvent("mxlang", { detail: { lang: current, page: location.pathname } }));
   }
+
+  if (legacyRedirect()) return;
 
   if (document.readyState === "loading") {
     document.addEventListener("DOMContentLoaded", init);
