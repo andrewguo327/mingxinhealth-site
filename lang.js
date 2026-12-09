@@ -65,14 +65,23 @@
     });
   }
 
+  /* Guides pages (article system) declare their own three-language paths in
+     window.MX_GUIDE_PATHS. Pages that do not declare it keep the original
+     behaviour and switch to the language homepage. */
+  function target(lang) {
+    var g = window.MX_GUIDE_PATHS;
+    if (g && g[lang]) return g[lang];
+    return PATHS[lang];
+  }
+
   function go(lang) {
     if (LANGS.indexOf(lang) < 0 || lang === current) return;
-    location.assign(PATHS[lang] + (location.hash || ""));
+    location.assign(target(lang) + (location.hash || ""));
   }
 
   window.MXLANG = {
     get: function () { return current; },
-    page: function (l) { return PATHS[l] || PATHS.en; },
+    page: function (l) { return target(l) || PATHS.en; },
     set: function (l) { go(l); },
     t: function (key, fallback) { return tr(current, key) || fallback || ""; }
   };

@@ -31,4 +31,214 @@
     <xhtml:link rel="alternate" hreflang="ar" href="https://mingxinhealth.com/ar/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mingxinhealth.com/"/>
   </url>
+  <url>
+    <loc>https://mingxinhealth.com/guides/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mingxinhealth.com/guides/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mingxinhealth.com/ru/guides/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mingxinhealth.com/ar/guides/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mingxinhealth.com/guides/"/>
+  </url>
+  <url>
+    <loc>https://mingxinhealth.com/ru/guides/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mingxinhealth.com/guides/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mingxinhealth.com/ru/guides/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mingxinhealth.com/ar/guides/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mingxinhealth.com/guides/"/>
+  </url>
+  <url>
+    <loc>https://mingxinhealth.com/ar/guides/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mingxinhealth.com/guides/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mingxinhealth.com/ru/guides/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mingxinhealth.com/ar/guides/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mingxinhealth.com/guides/"/>
+  </url>
+  <url>
+    <loc>https://mingxinhealth.com/guides/medical-tourism-china-guide.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mingxinhealth.com/guides/medical-tourism-china-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mingxinhealth.com/ru/guides/medical-tourism-china-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mingxinhealth.com/ar/guides/medical-tourism-china-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mingxinhealth.com/guides/medical-tourism-china-guide.html"/>
+  </url>
+  <url>
+    <loc>https://mingxinhealth.com/ru/guides/medical-tourism-china-guide.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mingxinhealth.com/guides/medical-tourism-china-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mingxinhealth.com/ru/guides/medical-tourism-china-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mingxinhealth.com/ar/guides/medical-tourism-china-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mingxinhealth.com/guides/medical-tourism-china-guide.html"/>
+  </url>
+  <url>
+    <loc>https://mingxinhealth.com/ar/guides/medical-tourism-china-guide.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mingxinhealth.com/guides/medical-tourism-china-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mingxinhealth.com/ru/guides/medical-tourism-china-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mingxinhealth.com/ar/guides/medical-tourism-china-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mingxinhealth.com/guides/medical-tourism-china-guide.html"/>
+  </url>
+  <url>
+    <loc>https://mingxinhealth.com/guides/medical-checkup-china-cost.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mingxinhealth.com/guides/medical-checkup-china-cost.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mingxinhealth.com/ru/guides/medical-checkup-china-cost.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mingxinhealth.com/ar/guides/medical-checkup-china-cost.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mingxinhealth.com/guides/medical-checkup-china-cost.html"/>
+  </url>
+  <url>
+    <loc>https://mingxinhealth.com/ru/guides/medical-checkup-china-cost.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mingxinhealth.com/guides/medical-checkup-china-cost.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mingxinhealth.com/ru/guides/medical-checkup-china-cost.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mingxinhealth.com/ar/guides/medical-checkup-china-cost.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mingxinhealth.com/guides/medical-checkup-china-cost.html"/>
+  </url>
+  <url>
+    <loc>https://mingxinhealth.com/ar/guides/medical-checkup-china-cost.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mingxinhealth.com/guides/medical-checkup-china-cost.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mingxinhealth.com/ru/guides/medical-checkup-china-cost.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mingxinhealth.com/ar/guides/medical-checkup-china-cost.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mingxinhealth.com/guides/medical-checkup-china-cost.html"/>
+  </url>
+  <url>
+    <loc>https://mingxinhealth.com/guides/second-opinion-china.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mingxinhealth.com/guides/second-opinion-china.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mingxinhealth.com/ru/guides/second-opinion-china.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mingxinhealth.com/ar/guides/second-opinion-china.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mingxinhealth.com/guides/second-opinion-china.html"/>
+  </url>
+  <url>
+    <loc>https://mingxinhealth.com/ru/guides/second-opinion-china.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mingxinhealth.com/guides/second-opinion-china.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mingxinhealth.com/ru/guides/second-opinion-china.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mingxinhealth.com/ar/guides/second-opinion-china.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mingxinhealth.com/guides/second-opinion-china.html"/>
+  </url>
+  <url>
+    <loc>https://mingxinhealth.com/ar/guides/second-opinion-china.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mingxinhealth.com/guides/second-opinion-china.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mingxinhealth.com/ru/guides/second-opinion-china.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mingxinhealth.com/ar/guides/second-opinion-china.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mingxinhealth.com/guides/second-opinion-china.html"/>
+  </url>
+  <url>
+    <loc>https://mingxinhealth.com/guides/cancer-care-coordination-china.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mingxinhealth.com/guides/cancer-care-coordination-china.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mingxinhealth.com/ru/guides/cancer-care-coordination-china.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mingxinhealth.com/ar/guides/cancer-care-coordination-china.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mingxinhealth.com/guides/cancer-care-coordination-china.html"/>
+  </url>
+  <url>
+    <loc>https://mingxinhealth.com/ru/guides/cancer-care-coordination-china.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mingxinhealth.com/guides/cancer-care-coordination-china.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mingxinhealth.com/ru/guides/cancer-care-coordination-china.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mingxinhealth.com/ar/guides/cancer-care-coordination-china.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mingxinhealth.com/guides/cancer-care-coordination-china.html"/>
+  </url>
+  <url>
+    <loc>https://mingxinhealth.com/ar/guides/cancer-care-coordination-china.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mingxinhealth.com/guides/cancer-care-coordination-china.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mingxinhealth.com/ru/guides/cancer-care-coordination-china.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mingxinhealth.com/ar/guides/cancer-care-coordination-china.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mingxinhealth.com/guides/cancer-care-coordination-china.html"/>
+  </url>
+  <url>
+    <loc>https://mingxinhealth.com/guides/medical-travel-russia-china.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mingxinhealth.com/guides/medical-travel-russia-china.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mingxinhealth.com/ru/guides/medical-travel-russia-china.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mingxinhealth.com/ar/guides/medical-travel-russia-china.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mingxinhealth.com/guides/medical-travel-russia-china.html"/>
+  </url>
+  <url>
+    <loc>https://mingxinhealth.com/ru/guides/medical-travel-russia-china.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mingxinhealth.com/guides/medical-travel-russia-china.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mingxinhealth.com/ru/guides/medical-travel-russia-china.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mingxinhealth.com/ar/guides/medical-travel-russia-china.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mingxinhealth.com/guides/medical-travel-russia-china.html"/>
+  </url>
+  <url>
+    <loc>https://mingxinhealth.com/ar/guides/medical-travel-russia-china.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mingxinhealth.com/guides/medical-travel-russia-china.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mingxinhealth.com/ru/guides/medical-travel-russia-china.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mingxinhealth.com/ar/guides/medical-travel-russia-china.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mingxinhealth.com/guides/medical-travel-russia-china.html"/>
+  </url>
+  <url>
+    <loc>https://mingxinhealth.com/guides/medical-travel-kazakhstan-china.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mingxinhealth.com/guides/medical-travel-kazakhstan-china.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mingxinhealth.com/ru/guides/medical-travel-kazakhstan-china.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mingxinhealth.com/ar/guides/medical-travel-kazakhstan-china.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mingxinhealth.com/guides/medical-travel-kazakhstan-china.html"/>
+  </url>
+  <url>
+    <loc>https://mingxinhealth.com/ru/guides/medical-travel-kazakhstan-china.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mingxinhealth.com/guides/medical-travel-kazakhstan-china.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mingxinhealth.com/ru/guides/medical-travel-kazakhstan-china.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mingxinhealth.com/ar/guides/medical-travel-kazakhstan-china.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mingxinhealth.com/guides/medical-travel-kazakhstan-china.html"/>
+  </url>
+  <url>
+    <loc>https://mingxinhealth.com/ar/guides/medical-travel-kazakhstan-china.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mingxinhealth.com/guides/medical-travel-kazakhstan-china.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mingxinhealth.com/ru/guides/medical-travel-kazakhstan-china.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mingxinhealth.com/ar/guides/medical-travel-kazakhstan-china.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mingxinhealth.com/guides/medical-travel-kazakhstan-china.html"/>
+  </url>
 </urlset>

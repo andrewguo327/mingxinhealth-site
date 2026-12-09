@@ -1,5 +1,7 @@
 # robots.txt — Mingxin Medical Tourism (China)
-# Public pages stay open to all crawlers; the AI and search bots below are listed explicitly.
+# https://mingxinhealth.com/
+# Public pages are open to all crawlers; the search and AI retrieval agents below
+# are listed explicitly so that no future wildcard rule can lock them out.
 
 User-agent: *
 Allow: /
@@ -19,6 +21,13 @@ User-agent: OAI-SearchBot
 Allow: /
 
 User-agent: ChatGPT-User
+Allow: /
+
+# Perplexity retrieval agents
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
 Allow: /
 
 Sitemap: https://mingxinhealth.com/sitemap.xml
