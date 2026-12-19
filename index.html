@@ -40,26 +40,228 @@
       "description": "Medical tourism coordination company registered in Hainan, China. We arrange appointments with Chinese public hospitals, medical interpretation, airport reception, travel and accommodation, and follow-up coordination for international patients. We are not a hospital and do not provide diagnosis or treatment.",
       "telephone": "+86 175 6169 3933",
       "email": "andrew@mingxinhealth.com",
-      "address": { "@type": "PostalAddress", "addressCountry": "CN", "addressRegion": "Hainan" },
-      "areaServed": { "@type": "Country", "name": "China" },
-      "knowsLanguage": ["en", "ru", "ar"],
-      "contactPoint": [{
-        "@type": "ContactPoint",
-        "contactType": "customer service",
-        "telephone": "+86 175 6169 3933",
-        "email": "andrew@mingxinhealth.com",
-        "availableLanguage": ["en", "ru", "ar"]
-      }]
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "CN",
+        "addressRegion": "Hainan"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "China"
+      },
+      "knowsLanguage": [
+        "en",
+        "ru",
+        "ar"
+      ],
+      "contactPoint": [
+        {
+          "@type": "ContactPoint",
+          "contactType": "customer service",
+          "telephone": "+86 175 6169 3933",
+          "email": "andrew@mingxinhealth.com",
+          "availableLanguage": [
+            "en",
+            "ru",
+            "ar"
+          ]
+        }
+      ],
+      "sameAs": [
+        "https://www.youtube.com/@mingxinhealth",
+        "https://www.instagram.com/andrew_mingxinhealth/",
+        "https://www.tiktok.com/@med_andrewguo"
+      ],
+      "founder": {
+        "@type": "Person",
+        "name": "Andrew Guo",
+        "jobTitle": "Founder"
+      },
+      "slogan": "Your Health Journey, Our Care."
     },
     {
       "@type": "Service",
       "@id": "https://mingxinhealth.com/#coordination",
       "name": "Medical tourism coordination in China",
       "serviceType": "Medical tourism coordination",
-      "provider": { "@id": "https://mingxinhealth.com/#organization" },
-      "areaServed": { "@type": "Country", "name": "China" },
-      "availableLanguage": ["en", "ru", "ar"],
-      "description": "Appointment coordination with Chinese public hospitals, medical communication and interpretation, airport reception, travel and accommodation arrangement, and follow-up coordination. Hospital diagnosis, treatment and charges are handled by the hospital."
+      "provider": {
+        "@id": "https://mingxinhealth.com/#organization"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "China"
+      },
+      "availableLanguage": [
+        "en",
+        "ru",
+        "ar"
+      ],
+      "description": "Appointment coordination with Chinese public hospitals, medical communication and interpretation, airport reception, travel and accommodation arrangement, and follow-up coordination. Hospital diagnosis, treatment and charges are handled by the hospital.",
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Coordination service packages (service fee only; hospital charges separate)",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Essential Checkup — 3 days"
+            },
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "minPrice": "1190",
+              "priceCurrency": "USD"
+            },
+            "description": "Coordination service fee from this amount; hospital charges are quoted separately by the treating hospital."
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Executive Checkup — 5 days"
+            },
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "minPrice": "2390",
+              "priceCurrency": "USD"
+            },
+            "description": "Coordination service fee from this amount; hospital charges are quoted separately by the treating hospital."
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Remote Second Opinion"
+            },
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "minPrice": "390",
+              "priceCurrency": "USD"
+            },
+            "description": "Coordination service fee from this amount; hospital charges are quoted separately by the treating hospital."
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "In-China Second Opinion — 4 days"
+            },
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "minPrice": "1890",
+              "priceCurrency": "USD"
+            },
+            "description": "Coordination service fee from this amount; hospital charges are quoted separately by the treating hospital."
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Oncology MDT Package — 10 days"
+            },
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "minPrice": "3900",
+              "priceCurrency": "USD"
+            },
+            "description": "Coordination service fee from this amount; hospital charges are quoted separately by the treating hospital."
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "CAR-T Programme Coordination — 30 days"
+            },
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "minPrice": "6900",
+              "priceCurrency": "USD"
+            },
+            "description": "Coordination service fee from this amount; hospital charges are quoted separately by the treating hospital."
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Surgery Coordination — per procedure"
+            },
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "minPrice": "2900",
+              "priceCurrency": "USD"
+            },
+            "description": "Coordination service fee from this amount; hospital charges are quoted separately by the treating hospital."
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "TCM & Rehabilitation — 14 days"
+            },
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "minPrice": "2450",
+              "priceCurrency": "USD"
+            },
+            "description": "Coordination service fee from this amount; hospital charges are quoted separately by the treating hospital."
+          }
+        ]
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://mingxinhealth.com/#faq",
+      "inLanguage": "en",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is the package price the full cost of treatment?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. The package price is our fixed service fee — coordination, interpretation, transfers and logistics. Hospital charges are separate and are quoted by the hospital after your records are reviewed. You will always see both figures before you commit."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "When do I pay, and how?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nothing is payable until you receive a written plan. After you accept it, 30% of the service fee reserves your dates, and the rest of the service fee is due on arrival. Hospital charges never pass through us — you pay the hospital directly on admission, by card, transfer or cash. Our invoice covers our service fee only."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What if the treatment plan changes after I arrive?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "If the plan or the cost changes, the hospital will explain the change and obtain your confirmation before proceeding. In an emergency, clinical decisions are made by the hospital under its own medical protocol. Our service fee stays unchanged unless the scope of coordination changes, and any change is agreed with you in writing first."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you help with the visa?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We help you obtain the hospital support documents required for a medical (M) visa application — the invitation and appointment confirmation are issued by the treating hospital or the authorised issuing body, and we coordinate that process for you. We also provide a document checklist for your local Chinese embassy. Visa decisions remain with the embassy."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which languages do you interpret?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "English, Russian and Arabic as standard, with other languages arranged on request. Interpretation covers consultations, consent, ward rounds and discharge — not just the first appointment."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I cancel?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Cancel more than 14 days before arrival for a full refund of the deposit, less bank charges. Within 14 days, the deposit is credited against a future date within 12 months."
+          }
+        }
+      ]
     }
   ]
 }

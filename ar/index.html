@@ -40,26 +40,173 @@
       "description": "Medical tourism coordination company registered in Hainan, China. We arrange appointments with Chinese public hospitals, medical interpretation, airport reception, travel and accommodation, and follow-up coordination for international patients. We are not a hospital and do not provide diagnosis or treatment.",
       "telephone": "+86 175 6169 3933",
       "email": "andrew@mingxinhealth.com",
-      "address": { "@type": "PostalAddress", "addressCountry": "CN", "addressRegion": "Hainan" },
-      "areaServed": { "@type": "Country", "name": "China" },
-      "knowsLanguage": ["en", "ru", "ar"],
-      "contactPoint": [{
-        "@type": "ContactPoint",
-        "contactType": "customer service",
-        "telephone": "+86 175 6169 3933",
-        "email": "andrew@mingxinhealth.com",
-        "availableLanguage": ["en", "ru", "ar"]
-      }]
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "CN",
+        "addressRegion": "Hainan"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "China"
+      },
+      "knowsLanguage": [
+        "en",
+        "ru",
+        "ar"
+      ],
+      "contactPoint": [
+        {
+          "@type": "ContactPoint",
+          "contactType": "customer service",
+          "telephone": "+86 175 6169 3933",
+          "email": "andrew@mingxinhealth.com",
+          "availableLanguage": [
+            "en",
+            "ru",
+            "ar"
+          ]
+        }
+      ],
+      "sameAs": [
+        "https://www.youtube.com/@mingxinhealth",
+        "https://www.instagram.com/andrew_mingxinhealth/",
+        "https://www.tiktok.com/@med_andrewguo"
+      ],
+      "founder": {
+        "@type": "Person",
+        "name": "Andrew Guo",
+        "jobTitle": "Founder"
+      },
+      "slogan": "Your Health Journey, Our Care."
     },
     {
       "@type": "Service",
       "@id": "https://mingxinhealth.com/#coordination",
       "name": "Medical tourism coordination in China",
       "serviceType": "Medical tourism coordination",
-      "provider": { "@id": "https://mingxinhealth.com/#organization" },
-      "areaServed": { "@type": "Country", "name": "China" },
-      "availableLanguage": ["en", "ru", "ar"],
-      "description": "Appointment coordination with Chinese public hospitals, medical communication and interpretation, airport reception, travel and accommodation arrangement, and follow-up coordination. Hospital diagnosis, treatment and charges are handled by the hospital."
+      "provider": {
+        "@id": "https://mingxinhealth.com/#organization"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "China"
+      },
+      "availableLanguage": [
+        "en",
+        "ru",
+        "ar"
+      ],
+      "description": "Appointment coordination with Chinese public hospitals, medical communication and interpretation, airport reception, travel and accommodation arrangement, and follow-up coordination. Hospital diagnosis, treatment and charges are handled by the hospital.",
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Coordination service packages (service fee only; hospital charges separate)",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Essential Checkup — 3 days"
+            },
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "minPrice": "1190",
+              "priceCurrency": "USD"
+            },
+            "description": "Coordination service fee from this amount; hospital charges are quoted separately by the treating hospital."
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Executive Checkup — 5 days"
+            },
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "minPrice": "2390",
+              "priceCurrency": "USD"
+            },
+            "description": "Coordination service fee from this amount; hospital charges are quoted separately by the treating hospital."
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Remote Second Opinion"
+            },
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "minPrice": "390",
+              "priceCurrency": "USD"
+            },
+            "description": "Coordination service fee from this amount; hospital charges are quoted separately by the treating hospital."
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "In-China Second Opinion — 4 days"
+            },
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "minPrice": "1890",
+              "priceCurrency": "USD"
+            },
+            "description": "Coordination service fee from this amount; hospital charges are quoted separately by the treating hospital."
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Oncology MDT Package — 10 days"
+            },
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "minPrice": "3900",
+              "priceCurrency": "USD"
+            },
+            "description": "Coordination service fee from this amount; hospital charges are quoted separately by the treating hospital."
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "CAR-T Programme Coordination — 30 days"
+            },
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "minPrice": "6900",
+              "priceCurrency": "USD"
+            },
+            "description": "Coordination service fee from this amount; hospital charges are quoted separately by the treating hospital."
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Surgery Coordination — per procedure"
+            },
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "minPrice": "2900",
+              "priceCurrency": "USD"
+            },
+            "description": "Coordination service fee from this amount; hospital charges are quoted separately by the treating hospital."
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "TCM & Rehabilitation — 14 days"
+            },
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "minPrice": "2450",
+              "priceCurrency": "USD"
+            },
+            "description": "Coordination service fee from this amount; hospital charges are quoted separately by the treating hospital."
+          }
+        ]
+      }
     }
   ]
 }

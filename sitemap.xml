@@ -241,4 +241,34 @@
     <xhtml:link rel="alternate" hreflang="ar" href="https://mingxinhealth.com/ar/guides/medical-travel-kazakhstan-china.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mingxinhealth.com/guides/medical-travel-kazakhstan-china.html"/>
   </url>
+  <url>
+    <loc>https://mingxinhealth.com/joint-kazakhstan.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mingxinhealth.com/joint-kazakhstan.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mingxinhealth.com/ru/joint-kazakhstan.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mingxinhealth.com/ar/joint-kazakhstan.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mingxinhealth.com/joint-kazakhstan.html"/>
+  </url>
+  <url>
+    <loc>https://mingxinhealth.com/ru/joint-kazakhstan.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mingxinhealth.com/joint-kazakhstan.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mingxinhealth.com/ru/joint-kazakhstan.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mingxinhealth.com/ar/joint-kazakhstan.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mingxinhealth.com/joint-kazakhstan.html"/>
+  </url>
+  <url>
+    <loc>https://mingxinhealth.com/ar/joint-kazakhstan.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mingxinhealth.com/joint-kazakhstan.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mingxinhealth.com/ru/joint-kazakhstan.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mingxinhealth.com/ar/joint-kazakhstan.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mingxinhealth.com/joint-kazakhstan.html"/>
+  </url>
 </urlset>

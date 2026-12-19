@@ -30,4 +30,38 @@ Allow: /
 User-agent: Perplexity-User
 Allow: /
 
+# Anthropic / Claude retrieval agents
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+# Google AI (Gemini) and Apple AI agents
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+# Meta AI, Yandex and Common Crawl agents
+User-agent: Meta-ExternalAgent
+Allow: /
+
+User-agent: YandexBot
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+# OpenAI training crawler (explicit, same policy as retrieval above)
+User-agent: GPTBot
+Allow: /
+
 Sitemap: https://mingxinhealth.com/sitemap.xml
