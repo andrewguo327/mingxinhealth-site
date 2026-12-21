@@ -700,6 +700,18 @@ footer .credits a:hover{color:var(--gold-soft)}
 [dir=rtl] .g-faq details p{padding:0 0 18px 30px}
 [dir=rtl] .g-eyebrow i{transform:none}
 </style>
+<!-- Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-KPY69RQPKS"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-KPY69RQPKS');
+  document.addEventListener('click', function(e) {
+    var a = e.target.closest('a[href*="wa.me"]');
+    if (a) gtag('event', 'whatsapp_click', {link_url: a.href, page_path: location.pathname});
+  });
+</script>
 </head>
 <body>
 <header id="hdr">
