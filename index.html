@@ -407,6 +407,29 @@
   .kicker span{font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:#1264A3;font-weight:700}
   h2{font-size:clamp(27px,3.2vw,39px);letter-spacing:-.024em;line-height:1.14}
   .lead{margin-top:16px;font-size:16px;color:var(--muted);max-width:60ch}
+  /* breakthroughs homepage */
+  .nav a.nav-bt{color:var(--brand);font-weight:700}
+  .nav-bt .new{background:var(--brand);color:#fff;font-size:9px;font-weight:700;padding:2px 6px;border-radius:8px;margin-inline-start:5px;vertical-align:2px;letter-spacing:.08em}
+  .mobile-menu a.nav-bt{color:var(--brand);font-weight:700}
+  .bt-home{background:var(--navy-deep);padding:72px 0 76px}
+  .bt-home .kicker span{color:#9FD0F2}
+  .bt-home h2{color:#fff}
+  .bt-home .lead{color:#C7DCEC}
+  .bt-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:38px}
+  .bt-card{background:#fff;border-top:3px solid var(--gold-soft);border-radius:4px;padding:28px 28px 24px;display:flex;flex-direction:column}
+  .bt-date{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--brand);font-weight:700;margin-bottom:10px}
+  .bt-card h3{font-size:21px;color:var(--navy-deep);margin-bottom:20px}
+  .bt-nums{display:flex;gap:22px;flex-wrap:wrap;margin-top:auto}
+  .bt-nums div{flex:1 1 100px}
+  .bt-nums b{display:block;font-size:25px;line-height:1.1;color:var(--brand);letter-spacing:-.02em}
+  .bt-nums span{display:block;margin-top:5px;font-size:12px;line-height:1.45;color:var(--muted)}
+  .bt-link{margin-top:22px;font-size:13.5px;font-weight:700;color:var(--brand)}
+  .bt-card:hover .bt-link{color:var(--brand-dark);text-decoration:underline}
+  .bt-all{margin-top:30px}
+  .bt-btn{display:inline-flex;align-items:center;gap:10px;padding:14px 26px;border-radius:3px;font-size:14.5px;font-weight:700;background:#fff;color:var(--navy-deep)}
+  .bt-btn:hover{background:#EAF4FB}
+  @media(max-width:760px){.bt-home{padding:54px 0 58px}.bt-grid{grid-template-columns:1fr}.bt-card{padding:24px 22px 20px}}
+
 
   /* why mingxin */
   .why{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:92px 0 84px}
@@ -772,7 +795,7 @@ location.replace("/"+m[1]+"/"+(location.hash||""));}})();
       <a href="#how" data-i18n="nav.how">How it works</a>
       <a href="#scope" data-i18n="nav.scope">Scope of care</a>
       <a href="#partners" data-i18n="nav.partners">For clinics</a>
-      <a class="nav-guides" href="/guides/" data-i18n="nav.guides">Guides</a><a href="/medical-breakthroughs.html">Breakthroughs</a>
+      <a class="nav-guides" href="/guides/" data-i18n="nav.guides">Guides</a><a class="nav-bt" href="/medical-breakthroughs.html">Breakthroughs<span class="new">NEW</span></a>
       <a href="#faq" data-i18n="nav.faq">FAQ</a>
       <a class="btn-mini" href="https://wa.me/8617561693933" target="_blank" rel="noopener" data-i18n="nav.wa">WhatsApp</a>
     </nav>
@@ -802,7 +825,7 @@ location.replace("/"+m[1]+"/"+(location.hash||""));}})();
     <a href="#how" data-i18n="nav.how">How it works</a>
     <a href="#scope" data-i18n="nav.scope">Scope of care</a>
     <a href="#partners" data-i18n="nav.partners">For clinics</a>
-    <a class="nav-guides" href="/guides/" data-i18n="nav.guides">Guides</a><a href="/medical-breakthroughs.html">Breakthroughs</a>
+    <a class="nav-guides" href="/guides/" data-i18n="nav.guides">Guides</a><a class="nav-bt" href="/medical-breakthroughs.html">Breakthroughs<span class="new">NEW</span></a>
     <a href="#faq" data-i18n="nav.faq">FAQ</a>
     <a href="#contact" data-i18n="nav.contact">Contact</a>
     <a href="https://wa.me/8617561693933" target="_blank" rel="noopener" data-i18n="nav.wa">WhatsApp</a>
@@ -838,6 +861,19 @@ location.replace("/"+m[1]+"/"+(location.hash||""));}})();
   </div>
   <div class="hero-media">
     <picture><source srcset="img/home/medical-consultation.webp" type="image/webp"><img src="img/home/medical-consultation.png" alt="Doctor reviewing a CT scan with an international patient and a Chinese medical coordinator outside a partner hospital" width="1672" height="941" fetchpriority="high"></picture>
+  </div>
+</section>
+
+<section class="bt-home" id="breakthroughs">
+  <div class="wrap">
+    <div class="kicker"><i></i><span>China Medical Breakthroughs</span></div>
+    <h2>Latest medical breakthroughs in China</h2>
+    <p class="lead">Dated, sourced reports of new treatments now being used in China — updated as new developments are reported. Suitability is assessed case by case by the treating hospital.</p>
+    <div class="bt-grid">
+      <a class="bt-card" href="/medical-breakthroughs.html#m-basd"><div class="bt-date">26 December 2026 · Shanghai</div><h3>A heart occluder that disappears</h3><div class="bt-nums"><div><b>30 min</b><span>procedure for a 5-year-old child</span></div><div><b>150+</b><span>biodegradable occluder cases</span></div><div><b>Jun 2026</b><span>NMPA approval in China</span></div></div><span class="bt-link">Read the report &rarr;</span></a>
+      <a class="bt-card" href="/medical-breakthroughs.html#emma"><div class="bt-date">25 December 2026 · Hefei, Anhui</div><h3>EMMA proton therapy for breast cancer</h3><div class="bt-nums"><div><b>&minus;98.6%</b><span>mean heart dose vs photon therapy</span></div><div><b>&minus;88.4%</b><span>lung high-dose volume</span></div><div><b>2</b><span>patients treated and discharged</span></div></div><span class="bt-link">Read the report &rarr;</span></a>
+    </div>
+    <div class="bt-all"><a class="bt-btn" href="/medical-breakthroughs.html">View all breakthroughs &rarr;</a></div>
   </div>
 </section>
 
