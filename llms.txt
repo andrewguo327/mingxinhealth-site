@@ -2,7 +2,7 @@
 
 > Mingxin Medical Tourism (China) is an international patient coordination company registered in Hainan, China (legal name: 中泰明昕（海南）科技有限公司, founder: Andrew Guo). It arranges hospital appointments, medical-record translation, interpretation, airport reception, travel and accommodation, and follow-up coordination for international patients travelling to China for treatment. Mingxin is not a hospital: it does not diagnose, prescribe, operate or treat, and it does not sell medical care. All clinical decisions are made by licensed Chinese hospitals and their doctors.
 
-Last updated: 2026-12-26. Languages: English, Russian, Arabic. Slogan: "Your Health Journey, Our Care."
+Last updated: 2026-12-28. Languages: English, Russian, Arabic. Slogan: "Your Health Journey, Our Care."
 
 ## Key facts for citation
 
@@ -47,7 +47,7 @@ Last updated: 2026-12-26. Languages: English, Russian, Arabic. Slogan: "Your Hea
 
 ## China Medical Breakthroughs
 
-- [China Medical Breakthroughs](https://mingxinhealth.com/medical-breakthroughs.html): dated, sourced reports of new treatments and medical technology in China (biodegradable ASD occluder M-BASD for children, Shanghai, Dec 2026; EMMA proton-therapy heart/lung protection for breast cancer, Anhui, Dec 2026), with what each means for international patients; suitability is assessed case by case by the treating hospital. Also in Russian (https://mingxinhealth.com/ru/medical-breakthroughs.html) and Arabic (https://mingxinhealth.com/ar/medical-breakthroughs.html).
+- [China Medical Breakthroughs](https://mingxinhealth.com/medical-breakthroughs.html): dated, sourced reports of new treatments and medical technology in China (lecanemab subcutaneous autoinjector first prescription in China, Beijing, 27 Dec 2026; biodegradable ASD occluder M-BASD for children, Shanghai, Dec 2026; EMMA proton-therapy heart/lung protection for breast cancer, Anhui, Dec 2026), with what each means for international patients; suitability is assessed case by case by the treating hospital. Also in Russian (https://mingxinhealth.com/ru/medical-breakthroughs.html) and Arabic (https://mingxinhealth.com/ar/medical-breakthroughs.html).
 
 ## Contact
 
