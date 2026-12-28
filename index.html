@@ -425,10 +425,12 @@
   .bt-nums span{display:block;margin-top:5px;font-size:12px;line-height:1.45;color:var(--muted)}
   .bt-link{margin-top:22px;font-size:13.5px;font-weight:700;color:var(--brand)}
   .bt-card:hover .bt-link{color:var(--brand-dark);text-decoration:underline}
+  .bt-card{overflow:hidden}
+  .bt-thumb{width:calc(100% + 56px);max-width:none;margin:-28px -28px 20px;height:200px;object-fit:cover;object-position:top center;display:block}
   .bt-all{margin-top:30px}
   .bt-btn{display:inline-flex;align-items:center;gap:10px;padding:14px 26px;border-radius:3px;font-size:14.5px;font-weight:700;background:#fff;color:var(--navy-deep)}
   .bt-btn:hover{background:#EAF4FB}
-  @media(max-width:760px){.bt-home{padding:54px 0 58px}.bt-grid{grid-template-columns:1fr}.bt-card{padding:24px 22px 20px}}
+  @media(max-width:760px){.bt-home{padding:54px 0 58px}.bt-grid{grid-template-columns:1fr}.bt-card{padding:24px 22px 20px}.bt-thumb{width:calc(100% + 44px);margin:-24px -22px 18px;height:180px}}
 
 
   /* why mingxin */
@@ -870,8 +872,8 @@ location.replace("/"+m[1]+"/"+(location.hash||""));}})();
     <h2>Latest medical breakthroughs in China</h2>
     <p class="lead">Dated, sourced reports of new treatments now being used in China — updated as new developments are reported. Suitability is assessed case by case by the treating hospital.</p>
     <div class="bt-grid">
-      <a class="bt-card" href="/medical-breakthroughs.html#lecanemab"><div class="bt-date">28 December 2026 · Beijing</div><h3>Lecanemab autoinjector: first prescription in China</h3><div class="bt-nums"><div><b>15 sec</b><span>per weekly injection</span></div><div><b>20+</b><span>patients in the first group</span></div><div><b>Weekly</b><span>instead of IV infusion every two weeks</span></div></div><span class="bt-link">Read the report &rarr;</span></a>
-      <a class="bt-card" href="/medical-breakthroughs.html#m-basd"><div class="bt-date">26 December 2026 · Shanghai</div><h3>A heart occluder that disappears</h3><div class="bt-nums"><div><b>30 min</b><span>procedure for a 5-year-old child</span></div><div><b>150+</b><span>biodegradable occluder cases</span></div><div><b>Jun 2026</b><span>NMPA approval in China</span></div></div><span class="bt-link">Read the report &rarr;</span></a>
+      <a class="bt-card" href="/medical-breakthroughs.html#lecanemab"><img class="bt-thumb" src="/img/breakthroughs/lecanemab-autoinjector-china-2026.svg" alt="Infographic: lecanemab autoinjector launched in China — 15 seconds per weekly injection, 20+ patients in the first group, Beijing, 27 December 2026" width="1200" height="1200" loading="lazy"><div class="bt-date">28 December 2026 · Beijing</div><h3>Lecanemab autoinjector: first prescription in China</h3><div class="bt-nums"><div><b>15 sec</b><span>per weekly injection</span></div><div><b>20+</b><span>patients in the first group</span></div><div><b>Weekly</b><span>instead of IV infusion every two weeks</span></div></div><span class="bt-link">Read the report &rarr;</span></a>
+      <a class="bt-card" href="/medical-breakthroughs.html#m-basd"><img class="bt-thumb" src="/img/breakthroughs/biodegradable-asd-occluder-shanghai-2026.svg" alt="Infographic: biodegradable ASD occluder in Shanghai — 30-minute procedure for a 5-year-old child, 150+ cases, NMPA approval June 2026" width="1200" height="1200" loading="lazy"><div class="bt-date">26 December 2026 · Shanghai</div><h3>A heart occluder that disappears</h3><div class="bt-nums"><div><b>30 min</b><span>procedure for a 5-year-old child</span></div><div><b>150+</b><span>biodegradable occluder cases</span></div><div><b>Jun 2026</b><span>NMPA approval in China</span></div></div><span class="bt-link">Read the report &rarr;</span></a>
     </div>
     <div class="bt-all"><a class="bt-btn" href="/medical-breakthroughs.html">View all breakthroughs &rarr;</a></div>
   </div>
