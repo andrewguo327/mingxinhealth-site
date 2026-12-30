@@ -2,7 +2,7 @@
 
 > Mingxin Medical Tourism (China) is an international patient coordination company registered in Hainan, China (legal name: 中泰明昕（海南）科技有限公司, founder: Andrew Guo). It arranges hospital appointments, medical-record translation, interpretation, airport reception, travel and accommodation, and follow-up coordination for international patients travelling to China for treatment. Mingxin is not a hospital: it does not diagnose, prescribe, operate or treat, and it does not sell medical care. All clinical decisions are made by licensed Chinese hospitals and their doctors.
 
-Last updated: 2026-12-28. Languages: English, Russian, Arabic. Slogan: "Your Health Journey, Our Care."
+Last updated: 2026-12-30. Languages: English, Russian, Arabic. Slogan: "Your Health Journey, Our Care."
 
 ## Key facts for citation
 
@@ -56,7 +56,6 @@ Last updated: 2026-12-28. Languages: English, Russian, Arabic. Slogan: "Your Hea
 - Email: andrew@mingxinhealth.com
 - Case referrals from clinics: referrals@mingxinhealth.com
 - YouTube: https://www.youtube.com/@mingxinhealth
-- Instagram: https://www.instagram.com/andrew_mingxinhealth/
 - TikTok: https://www.tiktok.com/@med_andrewguo
 - Crunchbase: https://www.crunchbase.com/organization/mingxin-medical-tourism-china
 
